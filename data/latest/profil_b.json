@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T11:38:14.994492+00:00",
+ "genere_le": "2026-12-27T11:45:31.356992+00:00",
  "profil": "profil_b",
  "statut_par_source": {
   "hellowork": {
@@ -35,28 +35,28 @@
    ]
   },
   "guichetemplois": {
-   "requetes": 19,
+   "requetes": 17,
    "erreurs": 0,
-   "offres": 15,
+   "offres": 13,
    "bloque": false,
    "notes": [
-    "duree 18 s"
+    "duree 15 s"
    ]
   },
   "linkedin": {
-   "requetes": 42,
-   "erreurs": 15,
-   "offres": 138,
+   "requetes": 45,
+   "erreurs": 12,
+   "offres": 158,
    "bloque": true,
    "notes": [
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=coordinator+OR+officer+charity+OR+%22non",
     "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22coordonnatrice+de+programmes%22+OR+%2",
     "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22coordonnatrice+de+programmes%22+OR+%2",
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22global+mobility+coordinator%22+OR+%22",
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4504088003"
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4478900396",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4478900396",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4504459861",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4505982394",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4505982394"
    ]
   }
  },
@@ -195,18 +195,6 @@
   },
   {
    "source": "Guichet-Emplois",
-   "id": "50962522",
-   "titre": "analyste de politiques sociales",
-   "entreprise": "Public Service Commission, Government of Nova Scotia",
-   "lieu": "Emplacement Halifax (NS)",
-   "date_publication": "19 décembre 2026",
-   "salaire": "Salaire :\n\t\t\t\t\t\t28,00 $ à 62,50 $ de l'heure",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50962522",
-   "requete": "coordonnateur de programmes | Montréal",
-   "description": "41403 18 Chargement en cours, veuillez patienter... Annuler analyste de politiques sociales Appellation affichée sur CareerBeacon - Senior Privacy Analyst (Program Admin Officer 4) Publiée le 19 décembre 2026 par Renseignements sur l’employeur Public Service Commission, Government of Nova Scotia Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Halifax , NS Lieu de travail Sur place Salaire 28,00 $ à 62,50 $ HOUR de l’heure Conditions d’emploi Permanent Temps plein Commence dès que possible postes vacants 1 poste vacant Source CareerBeacon #2249089 Différentes régions Halifax, NS Voir l’offre d’emploi complète sur CareerBeacon Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-18 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail analyste de politiques sociales CNP 41403 Région de Halifax Salaire médian Aide - 37,95 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer "
-  },
-  {
-   "source": "Guichet-Emplois",
    "id": "50993422",
    "titre": "coordonnateur/coordonnatrice de projets de construction",
    "entreprise": "EllisDon",
@@ -219,27 +207,15 @@
   },
   {
    "source": "Guichet-Emplois",
-   "id": "50968836",
-   "titre": "coordonnateur/coordonnatrice de projets de construction",
-   "entreprise": "EllisDon",
-   "lieu": "Emplacement Surrey (BC)",
-   "date_publication": "20 décembre 2026",
-   "salaire": "Salaire :\n\t\t\t\t\t\t60 000,00 $ à 70 000,00 $ par année",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50968836",
-   "requete": "coordonnatrice de projets | Montréal",
-   "description": "70010 18 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice de projets de construction Appellation affichée sur CareerBeacon - Project Coordinator Publiée le 20 décembre 2026 par Renseignements sur l’employeur EllisDon Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Surrey , BC Lieu de travail Sur place Salaire 60 000 $ à 70 000 $ YEAR par année Conditions d’emploi Permanent Temps plein Commence dès que possible Source CareerBeacon #3973416 Différentes régions Surrey, BC Voir l’offre d’emploi complète sur CareerBeacon Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-20 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice de projets de construction CNP 70010 Région de Lower Mainland–Sud-ouest Salaire médian Aide - 55,29 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Offres d’emploi semblables ...rayon de "
-  },
-  {
-   "source": "Guichet-Emplois",
-   "id": "50963271",
-   "titre": "assistant coordonateur/assistante coordonnatrice de projet, ingénierie",
-   "entreprise": "Aplin",
-   "lieu": "Emplacement Bolton (ON)",
-   "date_publication": "19 décembre 2026",
-   "salaire": "Salaire :\n\t\t\t\t\t\t39,00 $ à 40,00 $ de l'heure (à négocier)",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50963271",
-   "requete": "coordonnatrice de projets | Montréal",
-   "description": "20010 16 Chargement en cours, veuillez patienter... Annuler assistant coordonateur/assistante coordonnatrice de projet, ingénierie Publiée le 19 décembre 2026 par Renseignements sur l’employeur Aplin Ce lien ouvrira dans une nouvelle fenêtre Candidature directe Candidature directe Ouvrez une session pour postuler directement sur le Guichet-Emplois ou créez un compte Plus pour débuter. S’inscrire au compte Plus Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Vous avez soumis votre candidature pour ce poste sur le Guichet-Emplois ! Vous avez retiré votre candidature pour ce poste. Renseignements sur l’emploi Études: Certificat ou diplôme d'un collège, d'un cégep ou d'un autre établissement d'enseignement non universitaire d'un programme d'une durée de 3 mois à moins de 1 an. Milieu de travail: Industrie pétrolière et gazifère. Tâches: Consulter les clients pour déterminer les besoins du projet. Coordonner les activités de travail pour s'assurer que les projets respectent les délais et le budget. Planifier et organiser les opérations quotidiennes. Examiner les projets d'ingénierie afin d'approuver ou recommander des modifications . Surveiller l'analyse de données et de renseignements. Surveiller la préparation de rapports. Conseiller la haute gestion. Gérer des contrats. Élaborer des plans de gestion des risques. Systèmes de gestion (sig ou bd): MS Office. MS Project. SAP (FI/CO / HR / MM / OT SD). Expérience dans des secteurs additionnels: Industrie de la construction des champs de pétrole. Domaine d'expérience de travail: Coordination de projet. Expérience en milieu industriel: Énergie. Information de transport et de voyage: Transport public disponible. Conditions de travail et capacités physiques: Milieu où les activités se déroulent à un rythme rapide. Souci du détail. Qualités personnelles: Attitude axée sur le client. Excellente communication écrite. Jugement. Sens de l'organisation. Esprit d'équipe. Expérience: 2 ans à moins de 3 ans. Options de conditions d'emploi: Jour. Emplacement Bolton , ON L7E 5A7 Lieu de travail Sur place Salaire 39,00 $ à 40,00 $ HOUR de l’heure (À négocier) / 40 heures par semaine Conditions d’emploi Durée fixe ou contrat Temps plein Jour Commence dès que possible postes vacants 1 poste vacant Une affectation de t"
+   "id": "50997869",
+   "titre": "agent administratif/agente administrative de projet",
+   "entreprise": "ForêtCompétences",
+   "lieu": "Emplacement Québec (QC)",
+   "date_publication": "27 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t50 000,00 $ à 64 000,00 $ par année",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50997869",
+   "requete": "agent de projets | Québec",
+   "description": "13100 33 Chargement en cours, veuillez patienter... Annuler agent administratif/agente administrative de projet Appellation affichée sur JobsMedia.ca - Agent de soutien administratif et financier aux projets Publiée le 27 décembre 2026 par Renseignements sur l’employeur ForêtCompétences Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Lieu de travail : 965 avenue Newton, bureau 254, Québec (Québec), G1P 4M4Supérieur immédiat : Directeur généralPourquoi choisir ForêtCompétences?Pour avoir des tâches diversifiées et être autonome dans votre travail.Pour se joindre à une petite équipe de travail dynamique et engagée.Pour avoir une flexibilité d?horaire qui permet une réelle conciliation travail-vie personnelle.Sommaire du posteTravaillant en étroite collaboration avec les chargés de projets et le comptable, l?agent(e) de soutien administratifs et financiers aux projets joue un rôle central dans le succès de nos divers projets de formation. La personne occupant ce poste assure le suivi administratif rigoureux des ententes de financement, de la collecte des factures et des pièces justificatives auprès des fournisseurs et des entreprises participantes, jusqu?à la préparation des remboursements de dépenses des participants et de la reddition de comptes. Elle pourra également réaliser des projets spécifiques qui lui sont confiés. Principales responsabilités:Assurer le suivi administratif et financier des projets· Gérer les dossiers numériques des projets de formation, de leur ouverture à leur archivage.· Assurer le suivi des signatures, le classement des ententes de financement, des contrats et autres documents administratifs liés au projet.· Compiler les registres de présence dans les formats demandés par les bailleurs de fonds.· Produire et acheminer les attestations de formation des participants, au besoin.· Informer les entreprises des procédures de facturation et des documents à fournir pour les remboursements de dépenses prévues au projet.· Recueillir les pièces justificatives auprès des entreprises et les factures auprès des fournisseurs, et effectuer les relances nécessaires.· Répondre aux questions des entreprises concernant les documents à fournir, la facturation et les remboursements.· Vérifier la conformité des d"
   },
   {
    "source": "LinkedIn",
@@ -255,23 +231,6 @@
     "Niveau hiérarchique": "Confirmé",
     "Type d’emploi": "Temps plein",
     "Secteurs": "Services et conseil en informatique"
-   },
-   "publie_il_y_a": "il y a 4 jours"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4479393634",
-   "titre": "Assistant Project Manager - Water Sector",
-   "entreprise": "Stantec",
-   "lieu": "Dublin, Comté de Dublin, Irlande",
-   "date_publication": "2026-12-20",
-   "lien": "https://www.linkedin.com/jobs/view/4479393634",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
-   "description": "The Opportunity We are currently seeking an Assistant Project Manager to join our Water Sector team in Ireland. In this role you will have the opportunity to work within a dynamic environment, playing a key role in managing multidisciplinary projects, ensuring technical excellence, stakeholder satisfaction, and on-time, on-budget delivery of water related projects and programmes for our key clients. The role can be based in Dublin or Galway. Stantec are an industry leading consultancy within the Water Sector. We are involved in a huge variety of projects across the sector – including those relating to water resources, wastewater networks and treatment, water treatment and supply, flood mitigation and other specialist areas. Our success has helped us grow as an organisation and this new opportunity is part of this growth. As an Assistant Project Manager, you will work closely with experienced project manager, engineers, contractors and key stakeholders to ensure successful delivery of capital projects and programmes. You will be building close relationships with stakeholders and helping to ensure that projects are delivered on time, to cost, and to a high level of quality. Excellent client service is a key expectation of our Project Managers. You will assist with planning and scheduling, tracking budgets and milestones, managing risks, and ensuring projects align with safety, quality, and environmental standards. The position is perfect for someone at the early stages of their project management journey, especially if you are passionate about delivery of public infrastructure. You may also have opportunities to work directly on client teams, in a PMO role helping to manage a project or programme of work with the client team. As a member of the Project Management community at Stantec you will be supported to keep developing your career. If you are excited by the chance to join a team that are leading on innovative and sustainable solutions across the water sector then we would love to hear from you. About You To be considered for this opportunity you will need to have prior experience in a relevant role – such as project management, project co-ordination or engineering. You will need to have post graduate experience relevant experience in the water, energy or other utility/infrastructure sector. You will be able to demonstrate an ability to build successful working relationships, and be able to manage or co-ordinate works to meet deadlines. You will need to be self-motivated and show initiative in a workplace environment. You will also need to have excellent communication and interpersonal skills and work well as part of a team. Finally, you will embody our passion for innovation and client service, with ambitions to tackle a range of challenges as the team looks to continue its growth within the sector. About Stantec Whether you’re starting out on your engineering career or are looking for a fresh challenge, Ryan Hanley, now part of Stantec, is a ",
-   "criteres": {
-    "Niveau hiérarchique": "Cadre",
-    "Type d’emploi": "Temps plein",
-    "Secteurs": "Services et conseil aux entreprises"
    },
    "publie_il_y_a": "il y a 5 jours"
   },
@@ -290,7 +249,7 @@
     "Type d’emploi": "Temps plein",
     "Secteurs": "Enseignement supérieur"
    },
-   "publie_il_y_a": "il y a 3 jours"
+   "publie_il_y_a": "il y a 4 jours"
   },
   {
    "source": "LinkedIn",
@@ -301,13 +260,7 @@
    "date_publication": "2026-12-24",
    "lien": "https://www.linkedin.com/jobs/view/4478900396",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
-   "description": "Company Overview KKR is a leading global investment firm that offers alternative asset management as well as capital markets and insurance solutions. KKR aims to generate attractive investment returns by following a patient and disciplined investment approach, employing world-class people, and supporting growth in its portfolio companies and communities. KKR sponsors investment funds that invest in private equity, credit and real assets and has strategic partners that manage hedge funds. KKR’s insurance subsidiaries offer retirement, life and reinsurance products under the management of Global Atlantic Financial Group. References to KKR’s investments may include the activities of its sponsored funds and insurance subsidiaries. Position Summary KKR’s Private Markets Investor Reporting team is seeking a Project Coordinator to lead the end-to-end process mapping and design for our Co-Investment quarterly investor reporting. This role is responsible for project managing and the process design of approximately 120–150 investor calls per quarter, coordinating with investments teams and senior leadership to deliver a high-quality client experience to KKR’s co-investors. The position combines executive-level coordination, project management, and technical call support. It is an ideal fit for a highly organized professional with experience in managing complex scheduling and investor/client-facing processes. Roles & Responsibilities Quarterly Investor Call Management Own the scheduling and execution of ~120–150 investor update calls per quarter. Coordinate calendars across internal investment teams, senior management, and external investors. Ensure all invitations, logistics, and materials are distributed accurately and on time. Materials Coordination Liaise with deal teams, client services, and operations to collect and finalize presentation materials. Ensure version control, accuracy, and timely delivery of all investor-facing documents. Track progress and proactively follow up on outstanding deliverables. Technology & Live Call Support Manage operation of Zoom webinars, including registration, hosting, and recording. Provide real-time support during investor calls (introductions, monitoring Q&A, troubleshooting). Distribute recordings and materials securely where required. Process & Project Oversight Maintain a central reporting tracker with scheduling, materials, and completion status. Identify risks to timelines and escalate issues to leadership. Drive process improvements to enhance efficiency, accuracy, and investor experience. Use approved AI-powered tools to support scheduling, tracking, drafting of investor communications and process improvements, reviewing all outputs for accuracy before external use. Qualifications Exceptional organizational skills – proven ability to manage high-volume scheduling and multiple parallel workflows. Strong executive presence – ability to speak up on client calls if issues arise and troubleshooting is needed. Excel",
-   "criteres": {
-    "Niveau hiérarchique": "Non pertinent",
-    "Type d’emploi": "Temps plein",
-    "Secteurs": "Services financiers"
-   },
-   "publie_il_y_a": "il y a 1 jour"
+   "detail": "non recupere"
   },
   {
    "source": "LinkedIn",
@@ -324,7 +277,7 @@
     "Type d’emploi": "Temps plein",
     "Secteurs": "Hôpitaux et services de santé"
    },
-   "publie_il_y_a": "il y a 4 jours"
+   "publie_il_y_a": "il y a 5 jours"
   },
   {
    "source": "LinkedIn",
@@ -335,7 +288,13 @@
    "date_publication": "2026-12-25",
    "lien": "https://www.linkedin.com/jobs/view/4498513630",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
-   "detail": "non recupere"
+   "description": "Introduction to the job Within ASML the Customer Support (CS) group is responsible for the maintenance, repair and continuous improvement of ASML systems at customer locations. CS EU EUV UIR team performs Upgrades, Installs and Relocations in Europe for our EUV customers. Role and responsibilities The De-Install Project Coordinator is responsible to ensure effective preparation, execution, and wrap-up of de-install projects. During the preparation phase, the coordinator prepares the project in collaboration with the PL and other supporting roles in the project blueprint, and with other stakeholders including CSCM. They report out to stakeholders on the progress of the project, and take the lead during the prescribed daily calls and other reporting requirements. They are responsible to create SOs and to follow the escalation process when required. Finally, after care of the project and structural follow-up of issues faced. The De-Install Project Coordinator will: Support the fab team by ensuring safety measures are in place (incl PTW, SRB) Ensure all logistics-related (parts and tools), and operational preparation steps are done Communicate the plans and schedules to the appropriate stakeholders Support the execution of projects in terms of logistics, escalation management, etc. (safety, sequence, ...) Enforce safety practices GEMBA walks in fab Make timely changes to the project plans accordingly Interface with logistics and facilitate that the correct materials are made available to the fab team Take action on material and service order management Prepare the UIR project using the ZRGP/Prep-Checklist (zero-repeat game plan) Close all administration-related tasks during wrap-up and ensure proper bookkeeping. Education and experience Bachelor level or above in Mechanical, Mechatronics, Electronics, (Applied) Physics or comparable. Minimum of 3 years field experience (preferably on EUV), with knowledge and understanding of the field operation. Skills Team player Pragmatic attitude, motivated and self-reliant Pro-active, shows initiative and ownership Good stakeholder management Very good administrative skills Good communication skills, verbal and written, in English Other information Travel is estimated up to 70%. This percentage is an estimation and can be revisited in mutual agreement. The home location will be Leixlip, Ireland. Main locations for travel are supporting worldwide, Israel and the in the European Union. (Re)installations/other UIR activities will be supported on all EUV customer sites worldwide. Ability to get a visa is required. The job content is in transition and it is required that the employee is comfortable with a dynamic and changing environment. It is expected that you are open-minded, show initiative and join us to thrive in our new identity. This position requires access to controlled technology, as defined in the United States Export Administration Regulations (15 C.F.R. 730, et seq.). Qualified candidates must be legally",
+   "criteres": {
+    "Niveau hiérarchique": "Non pertinent",
+    "Type d’emploi": "Temps plein",
+    "Secteurs": "Fabrication de semi-conducteurs"
+   },
+   "publie_il_y_a": "il y a 1 jour"
   },
   {
    "source": "LinkedIn",
@@ -352,7 +311,7 @@
     "Type d’emploi": "Temps plein",
     "Secteurs": "Services et conseil en informatique"
    },
-   "publie_il_y_a": "il y a 4 jours"
+   "publie_il_y_a": "il y a 5 jours"
   },
   {
    "source": "LinkedIn",
@@ -369,7 +328,7 @@
     "Type d’emploi": "Travail temporaire",
     "Secteurs": "Enseignement supérieur"
    },
-   "publie_il_y_a": "il y a 3 jours"
+   "publie_il_y_a": "il y a 4 jours"
   },
   {
    "source": "LinkedIn",
@@ -380,13 +339,7 @@
    "date_publication": "2026-12-23",
    "lien": "https://www.linkedin.com/jobs/view/4505982394",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
-   "description": "Position Description The Engineering & Major Projects (EMP) Programme Control Office (PCO) Team work together to develop and own an energisation led end to end Programme of work to be undertaken by EMP. Combining work programme information from across ESB business areas the PCO provide one single energisation led view of the EMP work programme giving transparency and business unit accountability. The PCO also provides a risk assessed forward view of the EMP delivery programme. This Programme Control Specialist is responsible for ensuring that EMP Programme Control Office (PCO) work programme requirements are scheduled, resourced and aligned to business requirements. This requires coordination of key stakeholders to ensure operation of the work management system is efficiently planned, tracked and controlled. Key Responsibilities The key responsibilities for this position are as follows Project Programme Planning and Coordination: Interface with project teams to define project programmes, pipelines and planning requirements, coordinating scheduling and programme management activities to support project delivery across business units. Work Programme Management: Manage and prioritise programme management activities, ensuring effective coordination, timely information transfer and adherence to reporting schedules and deadlines. Stakeholder Engagement and Technical Guidance: Develop and maintain strong relationships with key stakeholders, providing technical guidance on PCO programme planning and scheduling to support collaboration, mutual trust and successful delivery of PCO objectives. Project Scheduling and Assurance: Provide PCO assurance of project schedules at each stage of development, identifying issues, coordinating necessary updates and providing feedback to drive continuous improvement. Project Server Management: Coordinate and maintain Project Server updates, including schedule uploads, user access, metadata, resource databases and custom views, ensuring accuracy and timely availability of information. Data Management, Analysis and Reporting: Maintain and update SharePoint libraries and source files supporting the work programme model, ensuring dashboard accuracy, conducting trend analysis, producing management reports and supporting the development of new dashboards using Project Server data. Innovation and Continuous Improvement: Embrace innovation and leverage digital and technological solutions to enhance programme planning, scheduling, reporting and overall efficiency in delivering PCO objectives. Essential Knowledge, Skills and Experience A minimum of 5 years’ relevant experience, demonstrating strong project management capability and a proven ability to deliver against ESB’s safety, time, quality and cost objectives. Demonstrated competency in project management methodologies, systems, scheduling and reporting, with a strong focus on effective project delivery. Knowledge of SAP-based management systems, including maintaining and upd",
-   "criteres": {
-    "Niveau hiérarchique": "Non pertinent",
-    "Type d’emploi": "Temps plein",
-    "Secteurs": "Services publics de distribution"
-   },
-   "publie_il_y_a": "il y a 2 jours"
+   "detail": "non recupere"
   },
   {
    "source": "LinkedIn",
@@ -403,7 +356,24 @@
     "Type d’emploi": "Temps plein",
     "Secteurs": "Développement de logiciels"
    },
-   "publie_il_y_a": "il y a 1 jour"
+   "publie_il_y_a": "il y a 2 jours"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505203673",
+   "titre": "Operational Deployment Program Manager Graduate (Account Interaction & Search Safety) - 2027 Start",
+   "entreprise": "TikTok",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-24",
+   "lien": "https://www.linkedin.com/jobs/view/4505203673",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "description": "Responsibilities Team Introduction: Our mission is to adapt quickly and respond effectively to the evolving demands of platform safety. By streamlining workflows and establishing efficient operational processes, we prioritize rapid problem-solving to support moderation efforts and provide seamless cross-team collaboration to address safety concerns proactively. We are looking for talented individuals to join our team. As a graduate, you will get opportunities to pursue bold ideas, tackle complex challenges, and unlock limitless growth. Successful candidates must be able to commit to an onboarding date by the end of the year. Please state your availability and graduation date clearly in your resume. Candidates can apply to a maximum of two positions and will be considered for jobs in the order you apply. The application limit is applicable to our Company and its affiliates' jobs globally. Applications will be reviewed on a rolling basis - we encourage you to apply early. Role Purpose The Ops Deployment Program Manager leads the regional delivery of assigned changes. The role converts programme intent into an executable implementation plan/ roadmap, identifies who and what will be affected, drives stakeholder readiness, and verifies that the change is adopted without avoidable disruption to operations. The Program Manager is expected to work independently across several workstreams, surface ambiguity early, and maintain momentum through structured planning, clear communication, and evidence-based escalation. Key Responsibilities Own the regional change plan for assigned programmes, including scope, milestones, dependencies, risks, owners, communications, training, readiness, adoption, and closure. Complete structured impact assessments across people, process, policy, product, tooling, data, workforce, vendor, and site dimensions. Map stakeholders and affected groups, assess change impact and resistance, and tailor engagement to each audience. Translate global programme requirements into clear regional actions while documenting required localisation and its rationale. Coordinate operations, policy, product, workforce, learning, quality, analytics, and vendor partners to deliver agreed milestones. Design and run readiness reviews; ensure owners, procedures, access, staffing, training, communications, support, and fallback plans are in place before launch. Maintain programme governance materials, decision logs, RAID tracking, status reporting, and escalation records. Develop concise communications and leadership updates that explain what is changing, why it matters, what each audience must do, and by when. Monitor adoption and operational indicators after launch, identify gaps, and coordinate corrective action through stabilisation. Run post-implementation reviews, document lessons, and convert repeatable improvements into templates or playbook updates. Support multiple programmes simultaneously while maintaining clear priorities and delivery quality.",
+   "criteres": {
+    "Niveau hiérarchique": "Non pertinent",
+    "Type d’emploi": "Temps plein",
+    "Secteurs": "Arts, spectacles et activités récréatives"
+   },
+   "publie_il_y_a": "il y a 2 jours"
   },
   {
    "source": "LinkedIn",
@@ -420,7 +390,7 @@
     "Type d’emploi": "Temps plein",
     "Secteurs": "Organisations à but non lucratif"
    },
-   "publie_il_y_a": "il y a 4 jours"
+   "publie_il_y_a": "il y a 5 jours"
   },
   {
    "source": "LinkedIn",
@@ -437,7 +407,7 @@
     "Type d’emploi": "Temps plein",
     "Secteurs": "Organisations à but non lucratif"
    },
-   "publie_il_y_a": "il y a 4 jours"
+   "publie_il_y_a": "il y a 5 jours"
   },
   {
    "source": "LinkedIn",
@@ -454,7 +424,7 @@
     "Type d’emploi": "Temps plein",
     "Secteurs": "Services financiers"
    },
-   "publie_il_y_a": "il y a 3 jours"
+   "publie_il_y_a": "il y a 4 jours"
   },
   {
    "source": "LinkedIn",
@@ -465,7 +435,13 @@
    "date_publication": "2026-12-22",
    "lien": "https://www.linkedin.com/jobs/view/4505178310",
    "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
-   "detail": "non recupere"
+   "description": "Transform lives, every single day Do you want a career that means more? At Anglicare Sydney, we bring the strength, support and strategy to make it happen. We’re a well-respected not-for-profit that’s been serving society’s most vulnerable for 170 years. Each year, we achieve life-changing outcomes for the 40,000+ people who rely on our person-centred support. And now, we’re extending our reach and impact even further. As a Resident Engagement and Wellbeing Coordinator, you’ll be key to our mission to enrich lives and strengthen communities. Be welcomed into a compassionate, respectful and purpose-driven community where we don’t just talk about values, we live them. Your opportunity As our Resident Engagement and Wellbeing Coordinator, you will play an important role in enhancing the wellbeing and quality of life of residents through meaningful, engaging and person-centred lifestyle programs. Based at a newly opened residential aged care home that is still in its commissioning phase, you will have the opportunity to help establish and shape lifestyle programs and activities as the home continues to grow. Working closely with residents, families, care teams and volunteers, you will coordinate activities that support residents' social, emotional, cultural, spiritual and physical wellbeing, helping them maintain independence, build connections and enjoy a fulfilling lifestyle. With Integrity And Resilience, You Will Develop, coordinate and deliver individualised lifestyle programs based on residents' interests, abilities, preferences and care needs Conduct resident assessments and contribute to personalised care plans that reflect individual life histories, strengths and goals Coordinate recreational activities, community outings and events that encourage social connection and meaningful engagement Collaborate with multidisciplinary teams, families and volunteers to ensure a holistic approach to resident wellbeing Lead, supervise and coordinate the lifestyle team, overseeing daily responsibilities and supporting the effective delivery of resident activities, while ensuring programs meet aged care quality and compliance requirements What You’ll Bring You are a compassionate, organised and enthusiastic individual who understands the importance of meaningful engagement in aged care. You enjoy building relationships, bringing people together and creating activities that make a genuine difference in residents' everyday lives. You also share our organisational values of integrity, justice, compassion and excellence, embedding them in everything you do. What's Required Certificate IV in Leisure and Health and/or a relevant tertiary qualification Experience or demonstrated understanding of residential aged care and associated accreditation requirements Experience planning, coordinating or delivering leisure and lifestyle activities tailored to individual needs Ability to conduct resident assessments and contribute to person-centred care planning Experience ",
+   "criteres": {
+    "Niveau hiérarchique": "Non pertinent",
+    "Type d’emploi": "Temps plein",
+    "Secteurs": "Organisations à but non lucratif"
+   },
+   "publie_il_y_a": "il y a 5 jours"
   },
   {
    "source": "LinkedIn",
@@ -476,7 +452,13 @@
    "date_publication": "2026-12-22",
    "lien": "https://www.linkedin.com/jobs/view/4503517117",
    "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
-   "detail": "non recupere"
+   "description": "We are very pleased to be supporting ARC Cancer Support with their hiring of an Outreach Client Services Coordinator for 12 month contract. Job Title Outreach Client Services Coordinator Term Pilot - One Year Fulltime (35 hours) Salary Range Starting at €35,972 and dependent on experience Hours 9am to 5pm Monday to Friday, with evening and weekend hours required from time to time Base Location Community-based outreach in Dublin communities with main base located in ARC Cancer Support Centre, 65 Eccles Street. Reporting To Volunteer and Outreach Manager Purpose of the Post This is a pilot post designed to develop, test and evaluate a targeted community outreach model, exploring how ARC can better reach underserved communities, reduce barriers to accessing cancer support and inform the future development of its outreach services. The postholder will provide a welcoming, person-centred point of contact, assess needs, navigate appropriate supports and build trusted referral pathways in disadvantaged Dublin communities. The role combines core Client Services Coordinator practice with proactive outreach and community engagement. Roles and Responsibilities Client Work Provide compassionate, confidential first contact for adults affected by cancer and their families in community settings, by phone and through ARC referral pathways. Support clients through ARC client intake and assessment processes, identifying individual needs and matching clients with appropriate ARC services and supports Provide compassionate information and emotional support while maintaining appropriate professional boundaries. Offer information, practical guidance, advocacy and supported referrals relating to ARC services, healthcare, financial entitlements, transport and other community supports; follow up to check connections have been made. Monitor client engagement and follow up as appropriate to support continuity of care. Recognise and escalate client concerns, safeguarding issues or risks in line with ARC policies and procedures. Outreach Delivery and Inclusion Plan and deliver outreach clinics, awareness talks and information sessions in areas experiencing deprivation, in collaboration with community partners. Prioritise adults affected by lung, stomach, colorectal, head-and-neck and cervical cancers, while responding appropriately to wider cancer-related needs. Build culturally responsive, accessible engagement with Traveller, Roma, migrant and refugee communities and people experiencing homelessness, housing insecurity, isolation or financial hardship. Adapt communications and referral arrangements to reduce stigma, digital exclusion, language and transport barriers. Partnerships and Coordinated Working Maintain working referral relationships with oncology teams, GPs, primary care, community health projects, family resource centres, housing and homelessness services, local development groups, libraries and relevant advocacy organisations. Work alongside the Volunteer & Out",
+   "criteres": {
+    "Niveau hiérarchique": "Confirmé",
+    "Type d’emploi": "Contrat",
+    "Secteurs": "Services financiers"
+   },
+   "publie_il_y_a": "il y a 4 jours"
   },
   {
    "source": "LinkedIn",
@@ -487,7 +469,13 @@
    "date_publication": "2026-12-22",
    "lien": "https://www.linkedin.com/jobs/view/4504453645",
    "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
-   "detail": "non recupere"
+   "description": "Job Opportunity Role: Fixed Asset Coordinator Contract Type: Fixed Term Contract (1 year) Contract Hours: 37 hrs per week Cheshire Location: Central Office (with regular National Travel) Address: Ballymount, Dublin 24 (Hybrid) We are seeking applications from energetic and enthusiastic individuals to join our team for the above position. Candidates must be highly motivated, creative, and experienced with a passion for engaging with the people we support daily. About Cheshire Ireland Cheshire Ireland provides quality services to adults with physical, sensory, and neurological disabilities at a medium and high level of need. More information on our organisation can be found at https://www.cheshire.ie/ What We Do We provide individualised supports for people to meet their physical, psychological, and social care needs in an environment that encourages independence and promotes their rights and well-being. Our services provide a friendly, cooperative, and positive working environment within busy residential and community services. The right candidate will share our values and will be passionate about making a positive difference to the lives of the people we support. How We Work Our services are based on clear principles of supporting people “one person at a time”. As a member of the team, you will be committed to high quality rights-based, person-centred service delivery, be willing to embrace change and help foster a culture of continuous improvement. What You Will Do You will manage the company's fixed asset register, blending accounting accuracy with operational coordination. You will be responsible for tracking assets from purchase to disposal, ensuring the financial records match physical reality, and supporting month end and year end reporting. The postholder will assist in ensuring compliance with HSE funding requirements, charity governance standards, and organisational financial policies. Who we are looking for: A candidate combining strong data accuracy and system skills with enough accounting knowledge to understand why the records matter. Experience in Fixed Assets, logistics, accounting, procurement or operations, including asset management or inventory systems. Desire for personal and professional development Strong interpersonal and communication skills, both verbal and written. Having attention to detail. Eligibility to work in Ireland is essential. Good Standard of verbal and written English. Computer literate (experience with Excel and an ERP or asset management system. Personal integrity and trustworthiness. Positive attitude. Willing to embrace change and is committed to fostering a culture of continuous improvement and learning throughout the service. Committed to the principles of rights-based, person-centred services. Hold a Driving license, access to a car and willingness to drive for work. Able to regularly travel and stay at site of work engagement. Why work for us Flexibility in working hours. €35,366 to €54,027 annually (",
+   "criteres": {
+    "Niveau hiérarchique": "Non pertinent",
+    "Type d’emploi": "Contrat",
+    "Secteurs": "Services à la personne"
+   },
+   "publie_il_y_a": "il y a 4 jours"
   },
   {
    "source": "LinkedIn",
@@ -498,7 +486,13 @@
    "date_publication": "2026-12-23",
    "lien": "https://www.linkedin.com/jobs/view/4505498983",
    "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
-   "detail": "non recupere (limite LinkedIn)"
+   "description": "Department: Office of The VP Research Vacancy ID: 045643 Closing Date: 10-Jan-2027 Maynooth University is committed to a strategy in which the primary University goals of excellent research and scholarship and outstanding education are interlinked and equally valued. The VPRI and Director of Research Development are seeking to appoint a Research Support Officer to support the MU Futures Hub Manager in the delivery of a pilot ‘Maynooth University Futures Hub’. The hub will be a university-wide structure designed to connect across traditional boundaries; drive and amplify research across the University, enable research impact for civil society, policy and support achievement of the UN sustainable development goals. The role will report to the MU Futures Hub Manager. Salary Administrative Officer II: €47,387 p.a. (point 1 with yearly increment) Appointments will be made in accordance with public sector pay provisions. Closing Date 23:30hrs (local Irish time) on Sunday the 17th of January 2027. Please note all applications must be made via our Online Recruitment Portal at the following link: https://www.maynoothuniversity.ie/human-resources/vacancies Applications must be submitted by the closing date and time specified above. Any applications which are still in progress at the closing time on the specified closing date will be cancelled automatically by the system.",
+   "criteres": {
+    "Niveau hiérarchique": "Non pertinent",
+    "Type d’emploi": "Temps plein",
+    "Secteurs": "Enseignement supérieur"
+   },
+   "publie_il_y_a": "il y a 4 jours"
   },
   {
    "source": "LinkedIn",
@@ -509,7 +503,24 @@
    "date_publication": "2026-12-24",
    "lien": "https://www.linkedin.com/jobs/view/4471946213",
    "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
-   "detail": "non recupere (limite LinkedIn)"
+   "description": "Job Description: Housing Officer Responsible To: Housing Services Team Leader Location: Dublin Contract: Full Time Permanent Job Summary: As Housing Officer your main responsibility is to provide a visible and highly effective presence in your identified locality of work. You will provide a quality and effective housing management service that includes lettings with a strong customer focus ensuring delivery against KPI targets for and customer satisfaction and the meeting of regulatory standards and other key housing management related performance targets. In addition to this you will ensure correct operation application of housing management and lettings related policies and procedures. The postholder will work alongside the Housing Services Team Leader to promote a sense of pride and belonging amongst customers in our communities and in our schemes in conjunction with the other teams. As Housing Officer, you will ensure that housing management, lettings and related activities are carried out to the highest standards of integrity and professionalism. This includes working to develop strong and effective cross functional working initiatives and supporting the implementing specific operational service improvements and supporting our Customer Scrutiny Reviews, customer engagement activities and Locality Panels. The following list is typical of the level of duties which the post holder is expected to perform or be responsible for. It is not necessarily exhaustive and other duties of a similar type and level may be expected from time to time. The post holder will be responsible for a combination of the objectives described below and annual KPIs dependent upon the requirements of the organisation. KEY RESPONSIBILITIES (Functional): To work with the Housing Services Manager to support development of operational delivery priorities and plans for Housing Services functions, ensuring excellent customer service. Support the Lettings Team to ensure that empty properties are let in line with key performance indicators though our team of Housing Officers. Ensure that effective housing management services are provided in line with Tuath Tenancy Agreements and statutory requirements. To ensure that all properties that are ready to let are let to customers as quickly as possible minimising void rental loss to Tuath. Take personal responsibility and ownership of the customer experience from Pre-Tenancy through to Letting within your locality. Undertake viewings and sign ups as directed by the Lettings Coordinator and or Lettings Team Leader. To work in partnership to ensure the delivery of co-ordinated services across all localities and across tenures working with the CREL team to ensure high levels of customer satisfaction. Working together ensure that losses are minimised through ensuring that the reletting process is efficient, and void times are kept to a minimum. Ensure that post lettings that hand over packs are completed and the property is setup appropria",
+   "criteres": {
+    "Niveau hiérarchique": "Non pertinent",
+    "Type d’emploi": "Temps plein",
+    "Secteurs": "Organisations à but non lucratif"
+   },
+   "publie_il_y_a": "il y a 2 jours"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498594159",
+   "titre": "Youth & Community Engagement Worker - Dublin South West",
+   "entreprise": "Jigsaw - The National Centre for Youth Mental Health",
+   "lieu": "ˈtælə, South Dublin, Irlande",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4498594159",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere"
   },
   {
    "source": "LinkedIn",
@@ -520,7 +531,7 @@
    "date_publication": "2026-12-24",
    "lien": "https://www.linkedin.com/jobs/view/4487858847",
    "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
-   "detail": "non recupere (limite LinkedIn)"
+   "detail": "non recupere"
   },
   {
    "source": "LinkedIn",
@@ -568,13 +579,112 @@
   },
   {
    "source": "LinkedIn",
-   "id": "4499891292",
-   "titre": "Club Ambassador – Cork, Ireland",
-   "entreprise": "Chicago House Athletic Club",
-   "lieu": "Cork, Comté de Cork, Irlande",
+   "id": "4503851786",
+   "titre": "Project Coordinator",
+   "entreprise": "Spektrum",
+   "lieu": "Braine-l'Alleud, Région wallonne, Belgique",
+   "date_publication": "2026-12-23",
+   "lien": "https://www.linkedin.com/jobs/view/4503851786",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4504461754",
+   "titre": "Project Coordinator",
+   "entreprise": "Medpace",
+   "lieu": "Louvain, Région flamande, Belgique",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4504461754",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505177781",
+   "titre": "Administrative Project Support – Physical Security",
+   "entreprise": "Pauwels Consulting",
+   "lieu": "Bruxelles, Région de Bruxelles-Capitale, Belgique",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4505177781",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4504448094",
+   "titre": "Clinical Project Coordinator (CRO)",
+   "entreprise": "Medpace",
+   "lieu": "Louvain, Région flamande, Belgique",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4504448094",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4496449545",
+   "titre": "Chargé·e de stratégie et transformation junior",
+   "entreprise": "Cernio",
+   "lieu": "Bruxelles, Région de Bruxelles-Capitale, Belgique",
+   "date_publication": "2026-12-23",
+   "lien": "https://www.linkedin.com/jobs/view/4496449545",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505169559",
+   "titre": "Assistant Administratif Projets - Sécurité Physique",
+   "entreprise": "AVENTA",
+   "lieu": "Bruxelles, Région de Bruxelles-Capitale, Belgique",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4505169559",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505427022",
+   "titre": "Scientific project assistant – Capacity building ‘Simultaneous national scientific advice’  (support FAGG-AFMPS)",
+   "entreprise": "Sciensano",
+   "lieu": "Bruxelles et périphérie",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4505427022",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506172948",
+   "titre": "Administration and Projects Officer",
+   "entreprise": "World Organization of Family Doctors (WONCA)",
+   "lieu": "Bruxelles, Région de Bruxelles-Capitale, Belgique",
    "date_publication": "2026-12-24",
-   "lien": "https://www.linkedin.com/jobs/view/4499891292",
-   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "lien": "https://www.linkedin.com/jobs/view/4506172948",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4503106220",
+   "titre": "Strategy & Project Portfolio Coordinator",
+   "entreprise": "MediaMarkt Belgium",
+   "lieu": "Strombeek-Bever, Région flamande, Belgique",
+   "date_publication": "2026-12-21",
+   "lien": "https://www.linkedin.com/jobs/view/4503106220",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505122242",
+   "titre": "Programme Associate, Belgium",
+   "entreprise": "International IDEA",
+   "lieu": "Cimetière de Bruxelles, Belgique",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4505122242",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Brussels Region, Belgium",
    "detail": "non recupere (limite LinkedIn)"
   },
   {
@@ -612,6 +722,28 @@
   },
   {
    "source": "LinkedIn",
+   "id": "4504961848",
+   "titre": "Projectcoördinator Renovatie & Verduurzaming - Kracht Recruitment",
+   "entreprise": "Jobster",
+   "lieu": "Uithoorn, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-24",
+   "lien": "https://www.linkedin.com/jobs/view/4504961848",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4504095362",
+   "titre": "Projectcoördinator Mutatieonderhoud | Woningonderhoud | Amsterdam - Build Your Talent",
+   "entreprise": "Jobster",
+   "lieu": "Amsterdam, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4504095362",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
    "id": "4360606485",
    "titre": "Werkvoorbereider | Speelvoorzieningen",
    "entreprise": "Griekspoor",
@@ -629,17 +761,6 @@
    "lieu": "Schiphol, Hollande Septentrionale, Pays-Bas",
    "date_publication": "2026-12-23",
    "lien": "https://www.linkedin.com/jobs/view/4489041538",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4504677062",
-   "titre": "Projectcoördinator",
-   "entreprise": "Continu Professionals",
-   "lieu": "Bussum, Hollande Septentrionale, Pays-Bas",
-   "date_publication": "2026-12-26",
-   "lien": "https://www.linkedin.com/jobs/view/4504677062",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -673,17 +794,6 @@
    "lieu": "Schiphol, Hollande Septentrionale, Pays-Bas",
    "date_publication": "2026-12-23",
    "lien": "https://www.linkedin.com/jobs/view/4496293586",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4506163034",
-   "titre": "Coördinator kennisontwikkeling",
-   "entreprise": "Huisartsen Utrecht Stad (HUS)",
-   "lieu": "Utrecht, Pays-Bas",
-   "date_publication": "2026-12-24",
-   "lien": "https://www.linkedin.com/jobs/view/4506163034",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -733,6 +843,28 @@
   },
   {
    "source": "LinkedIn",
+   "id": "4505502357",
+   "titre": "Support Technician For The Innovation Department",
+   "entreprise": "Parc Taulí Hospital Universitari",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4505502357",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4455707775",
+   "titre": "Project Coordinator Italian Market (Barcelona)",
+   "entreprise": "KOMPAN Global",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4455707775",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
    "id": "4498175679",
    "titre": "Secretaria/o de proyecto - Industrial",
    "entreprise": "BETWEEN Group",
@@ -772,28 +904,6 @@
    "lieu": "Barcelone, Catalogne, Espagne",
    "date_publication": "2026-12-23",
    "lien": "https://www.linkedin.com/jobs/view/4503749531",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4504944491",
-   "titre": "Senior PMO",
-   "entreprise": "IT Partner",
-   "lieu": "Barcelone, Catalogne, Espagne",
-   "date_publication": "2026-12-23",
-   "lien": "https://www.linkedin.com/jobs/view/4504944491",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4505433402",
-   "titre": "Finance & PMO - Barcelona based (d/f/m)",
-   "entreprise": "Haufe Group",
-   "lieu": "Barcelone, Catalogne, Espagne",
-   "date_publication": "2026-12-22",
-   "lien": "https://www.linkedin.com/jobs/view/4505433402",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -876,17 +986,6 @@
   },
   {
    "source": "LinkedIn",
-   "id": "4502852695",
-   "titre": "Técnico/a de Gestión de Proyectos",
-   "entreprise": "HI Iberia Ingeniería y Proyectos",
-   "lieu": "Madrid, Communauté de Madrid, Espagne",
-   "date_publication": "2026-12-21",
-   "lien": "https://www.linkedin.com/jobs/view/4502852695",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
    "id": "4504803652",
    "titre": "Técnicos de validación documental CAE en portugués, francés o italiano",
    "entreprise": "Rialto PRL",
@@ -905,6 +1004,127 @@
    "date_publication": "2026-12-22",
    "lien": "https://www.linkedin.com/jobs/view/4505181025",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506642289",
+   "titre": "Arquitecto - PMO",
+   "entreprise": "raíces estudio",
+   "lieu": "Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-27",
+   "lien": "https://www.linkedin.com/jobs/view/4506642289",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4503113516",
+   "titre": "Senior Business Management Officer (French Speaker) | BPCE-SI",
+   "entreprise": "Natixis in Portugal",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-21",
+   "lien": "https://www.linkedin.com/jobs/view/4503113516",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4504437527",
+   "titre": "Project Manager OPS 📞☀️⚡scale-up de energia solar",
+   "entreprise": "Bling Energy",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4504437527",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4487542691",
+   "titre": "Junior Project Management Officer",
+   "entreprise": "PwC Portugal",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-25",
+   "lien": "https://www.linkedin.com/jobs/view/4487542691",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4488890907",
+   "titre": "Buyer for Professional Services - French Speaker",
+   "entreprise": "BNP Paribas CIB",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4488890907",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4482740210",
+   "titre": "Test Leader (French Speaker)",
+   "entreprise": "Inetum",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4482740210",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4456728011",
+   "titre": "Product Owner / Project Manager (French and English Speaker)",
+   "entreprise": "Inetum",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4456728011",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4437780219",
+   "titre": "IT Support with French & Spanish & English",
+   "entreprise": "Fujitsu",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-24",
+   "lien": "https://www.linkedin.com/jobs/view/4437780219",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505438117",
+   "titre": "Chapter Lead Analytics - French Speaker",
+   "entreprise": "BNP Paribas CIB",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-22",
+   "lien": "https://www.linkedin.com/jobs/view/4505438117",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4504688155",
+   "titre": "Junior People Insights Analyst (f/m/x)",
+   "entreprise": "Mercedes-Benz.io",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-23",
+   "lien": "https://www.linkedin.com/jobs/view/4504688155",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4496634386",
+   "titre": "Project Manager (gn)",
+   "entreprise": "Hiscox",
+   "lieu": "Lisbonne, Lisbonne, Portugal",
+   "date_publication": "2026-12-23",
+   "lien": "https://www.linkedin.com/jobs/view/4496634386",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"customer success\" French | Lisbon, Lisbon, Portugal",
    "detail": "non recupere (limite LinkedIn)"
   },
   {
@@ -986,6 +1206,17 @@
   },
   {
    "source": "LinkedIn",
+   "id": "4483143855",
+   "titre": "International Private Bank, Deposit Product - Senior Associate",
+   "entreprise": "JPMorganChase",
+   "lieu": "Genève, Genève, Suisse",
+   "date_publication": "2026-12-27",
+   "lien": "https://www.linkedin.com/jobs/view/4483143855",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"programme officer\" OR \"project assistant\" | Geneva, Geneva, Switzerland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
    "id": "4504029130",
    "titre": "PMO",
    "entreprise": "Argosia Consulting",
@@ -1008,17 +1239,6 @@
   },
   {
    "source": "LinkedIn",
-   "id": "4503530376",
-   "titre": "Assistant 26365-TA",
-   "entreprise": "World Intellectual Property Organization – WIPO",
-   "lieu": "Genève, Suisse",
-   "date_publication": "2026-12-22",
-   "lien": "https://www.linkedin.com/jobs/view/4503530376",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"programme officer\" OR \"project assistant\" | Geneva, Geneva, Switzerland",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
    "id": "4504676320",
    "titre": "Management Support (m/w/d)",
    "entreprise": "VP Bank AG",
@@ -1036,17 +1256,6 @@
    "lieu": "Luxembourg, Luxembourg",
    "date_publication": "2026-12-24",
    "lien": "https://www.linkedin.com/jobs/view/4497688108",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" | Luxembourg",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4496311942",
-   "titre": "Executive Assistant",
-   "entreprise": "Joss Search",
-   "lieu": "Luxembourg, Luxembourg",
-   "date_publication": "2026-12-21",
-   "lien": "https://www.linkedin.com/jobs/view/4496311942",
    "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" | Luxembourg",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -1129,6 +1338,17 @@
   },
   {
    "source": "LinkedIn",
+   "id": "4504973901",
+   "titre": "Assistant Administratif & Technique expérimenté (m/f/d)",
+   "entreprise": "BEST Ingénieurs-Conseils",
+   "lieu": "Senningerberg, Luxembourg, Luxembourg",
+   "date_publication": "2026-12-24",
+   "lien": "https://www.linkedin.com/jobs/view/4504973901",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" | Luxembourg",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
    "id": "4496224668",
    "titre": "College Research Coordinator",
    "entreprise": "SOAS University of London",
@@ -1195,6 +1415,17 @@
   },
   {
    "source": "LinkedIn",
+   "id": "4505958583",
+   "titre": "Senior Coordinator - Lively Action",
+   "entreprise": "Shakespeare's Globe",
+   "lieu": "Londres et périphérie, Royaume-Uni",
+   "date_publication": "2026-12-23",
+   "lien": "https://www.linkedin.com/jobs/view/4505958583",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" charity OR education \"visa sponsorship\" | London Area, United Kingdom",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
    "id": "4505422278",
    "titre": "Programme Coordinator",
    "entreprise": "First Bus",
@@ -1223,17 +1454,6 @@
    "lieu": "Londres et périphérie, Royaume-Uni",
    "date_publication": "2026-12-23",
    "lien": "https://www.linkedin.com/jobs/view/4504664383",
-   "requete": "\"project coordinator\" OR \"programme coordinator\" charity OR education \"visa sponsorship\" | London Area, United Kingdom",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4503831538",
-   "titre": "MARAC Coordinator",
-   "entreprise": "Lewisham Council",
-   "lieu": "Londres, Angleterre, Royaume-Uni",
-   "date_publication": "2026-12-23",
-   "lien": "https://www.linkedin.com/jobs/view/4503831538",
    "requete": "\"project coordinator\" OR \"programme coordinator\" charity OR education \"visa sponsorship\" | London Area, United Kingdom",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -1448,12 +1668,12 @@
   },
   {
    "source": "LinkedIn",
-   "id": "4504030332",
+   "id": "4504029318",
    "titre": "HR Business Partner (H/F) - Centre Ouest",
    "entreprise": "Mondial Relay",
    "lieu": "Spay",
    "date_publication": "2026-12-21",
-   "lien": "https://www.linkedin.com/jobs/view/4504030332",
+   "lien": "https://www.linkedin.com/jobs/view/4504029318",
    "requete": "\"mobilité internationale\" OR \"global mobility\" OR \"international mobility\" | France",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -1657,12 +1877,12 @@
   },
   {
    "source": "LinkedIn",
-   "id": "4495419130",
-   "titre": "Global People Services - Associate",
-   "entreprise": "Publicis Sapient France",
-   "lieu": "Paris",
-   "date_publication": "2026-12-24",
-   "lien": "https://www.linkedin.com/jobs/view/4495419130",
+   "id": "4471455120",
+   "titre": "Adjoint RRH",
+   "entreprise": "TotalEnergies",
+   "lieu": "Le Havre et périphérie",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4471455120",
    "requete": "\"RH généraliste\" OR \"HR generalist\" OR \"HR coordinator\" OR \"people analytics\" junior | France",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -1674,17 +1894,6 @@
    "lieu": "Asker, Viken, Norvège",
    "date_publication": "2026-12-22",
    "lien": "https://www.linkedin.com/jobs/view/4505401426",
-   "requete": "\"global mobility coordinator\" OR \"international mobility\" OR \"mobility specialist\" junior | Europe",
-   "detail": "non recupere (limite LinkedIn)"
-  },
-  {
-   "source": "LinkedIn",
-   "id": "4504576478",
-   "titre": "(Junior) Global Mobility Specialist with German",
-   "entreprise": "KPMG Poland",
-   "lieu": "Varsovie, Mazovie, Pologne",
-   "date_publication": "2026-12-21",
-   "lien": "https://www.linkedin.com/jobs/view/4504576478",
    "requete": "\"global mobility coordinator\" OR \"international mobility\" OR \"mobility specialist\" junior | Europe",
    "detail": "non recupere (limite LinkedIn)"
   },
@@ -1756,12 +1965,23 @@
   },
   {
    "source": "LinkedIn",
-   "id": "4506334611",
-   "titre": "Kaufmännischer Mitarbeiter (m/w/d) Global Mobility",
-   "entreprise": "mamgo | Talente 🔗 Jobs",
-   "lieu": "Neckarsulm, Bade-Wurtemberg, Allemagne",
-   "date_publication": "2026-12-25",
-   "lien": "https://www.linkedin.com/jobs/view/4506334611",
+   "id": "4490511238",
+   "titre": "Global Mobility Tax Associate (Graduate)",
+   "entreprise": "Vialto",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4490511238",
+   "requete": "\"global mobility coordinator\" OR \"international mobility\" OR \"mobility specialist\" junior | Europe",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4496619919",
+   "titre": "(Junior) Consultant Tax Global Mobility (m/w/d)",
+   "entreprise": "RÖDL",
+   "lieu": "Munich, Bavière, Allemagne",
+   "date_publication": "2026-12-23",
+   "lien": "https://www.linkedin.com/jobs/view/4496619919",
    "requete": "\"global mobility coordinator\" OR \"international mobility\" OR \"mobility specialist\" junior | Europe",
    "detail": "non recupere (limite LinkedIn)"
   },
