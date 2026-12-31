@@ -1,0 +1,527 @@
+{
+ "genere_le": "2026-12-31T13:01:44.807514+00:00",
+ "profil": "profil_b",
+ "statut_par_source": {
+  "hellowork": {
+   "requetes": 17,
+   "erreurs": 17,
+   "offres": 0,
+   "bloque": false,
+   "notes": [
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=charg%C3%A9+de+projets+association&l=France&d=w&p=1",
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=coordinateur+de+programmes&l=France&d=w&p=1",
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=charg%C3%A9+de+projets+%C3%A9ducation&l=France&d=w&p=1",
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=coordinateur+jeunesse&l=France&d=w&p=1",
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=mobilit%C3%A9+internationale&l=France&d=w&p=1",
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=charg%C3%A9+de+mobilit%C3%A9+internationale&l=France&d=w&p=1",
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=projets+europ%C3%A9ens&l=France&d=w&p=1",
+    "HTTP 403 https://www.hellowork.com/fr-fr/emploi/recherche.html?k=Erasmus&l=France&d=w&p=1"
+   ]
+  },
+  "apec": {
+   "requetes": 10,
+   "erreurs": 9,
+   "offres": 0,
+   "bloque": true,
+   "notes": [
+    "recherche mobilité internationale: HTTP 403",
+    "recherche chargé de projets européens: HTTP 403",
+    "recherche coordinateur de programmes: HTTP 403",
+    "recherche chargé de projets association: HTTP 403",
+    "recherche relations internationales: HTTP 403",
+    "recherche chargé de partenariats: HTTP 403",
+    "recherche RH généraliste: HTTP 403",
+    "recherche chargé de mission: HTTP 403"
+   ]
+  },
+  "guichetemplois": {
+   "requetes": 15,
+   "erreurs": 0,
+   "offres": 11,
+   "bloque": false,
+   "notes": [
+    "duree 14 s"
+   ]
+  },
+  "linkedin": {
+   "requetes": 16,
+   "erreurs": 13,
+   "offres": 30,
+   "bloque": true,
+   "notes": [
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=coordinator+OR+officer+charity+OR+%22non",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=coordinator+OR+officer+charity+OR+%22non",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm"
+   ]
+  }
+ },
+ "offres": [
+  {
+   "source": "Guichet-Emplois",
+   "id": "51015854",
+   "titre": "consultant/consultante en immigration",
+   "entreprise": "Bridgefort Immigration",
+   "lieu": "Emplacement Moncton (NB)",
+   "date_publication": "30 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t35 000,00 $ à 65 000,00 $ par année (à négocier)",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51015854",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41403 16 Chargement en cours, veuillez patienter... Annuler consultant/consultante en immigration Publiée le 30 décembre 2026 par Renseignements sur l’employeur Bridgefort Immigration Ce lien ouvrira dans une nouvelle fenêtre Candidature directe Candidature directe Ouvrez une session pour postuler directement sur le Guichet-Emplois ou créez un compte Plus pour débuter. S’inscrire au compte Plus Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Vous avez soumis votre candidature pour ce poste sur le Guichet-Emplois ! Vous avez retiré votre candidature pour ce poste. Renseignements sur l’emploi Études: Baccalauréat. Autres langues: hindi. goudjrati. pendjabi. Tâches: Offrir la formation au personnel. Effectuer des tâches administratives. Superviser le personnel de bureau et les bénévoles. Donner des conseils et des suggestions. Discuter avec les clients de l'utilisation des installations. Tenir des registres d'entretien et des dossiers. Déléguer le travail au personnel de soutien. Genre d'expérience: Préparation des dossiers. Questions de sélection: Êtes-vous disponible pour des quarts de travail ou du travail sur appel?. Possédez-vous les certifications requises mentionnées dans l'offre d'emploi?. Expérience: 1 mois à moins de 7 mois. Options de conditions d'emploi: Matin. Jour. Autres avantages: Stationnement gratuit disponible. Autres avantages. Emplacement Moncton , NB E1C 1Y3 Lieu de travail Sur place Salaire 35 000 $ à 65 000 $ YEAR par année (À négocier) / 40 heures par semaine Conditions d’emploi Permanent Temps plein Matin, Jour Commence dès que possible Avantages sociaux : Autres avantages postes vacants 1 poste vacant Source Guichet-Emplois #3753725 Différentes régions Moncton, NB Aperçu Langues Anglais ou français Éducation Baccalauréat Expérience 1 mois à moins de 7 mois Sur place Le travail doit être effectué en personne. Il n’y aucune possibilité de travail à distance. Langues constituant un atout hindi goudjrati pendjabi Responsabilités Tâches Offrir la formation au personnel Effectuer des tâches administratives Superviser le personnel de bureau et les bénévoles Donner des conseils et des suggestions Discuter avec les clients de l'utilisation des installations Tenir des registres d'entretien et des dossiers Déléguer le travail au p"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "51012726",
+   "titre": "coordonnateur/coordonnatrice des loisirs",
+   "entreprise": "Saskatchewan Health Authority",
+   "lieu": "Emplacement Assiniboia (SK)",
+   "date_publication": "29 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\tÉchelle salariale 13, 2 799,00 $ à 3 000,00 $ (3 échelons)",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51012726",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 29 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Assiniboia , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Durée fixe ou contrat Temps plein Commence dès que possible Source SaskJobs #1569611 Différentes régions Assiniboia, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-05 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Swift Current–Moose Jaw Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-11-24"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "51012810",
+   "titre": "coordonnateur/coordonnatrice des loisirs",
+   "entreprise": "Saskatchewan Health Authority",
+   "lieu": "Emplacement Watson (SK)",
+   "date_publication": "29 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\tÉchelle salariale 13, 2 799,00 $ à 3 000,00 $ (3 échelons)",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51012810",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 29 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Watson , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Temps plein Commence dès que possible Source SaskJobs #1569511 Différentes régions Watson, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-05 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Yorkton–Melville Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-11-24"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "51012391",
+   "titre": "coordonnateur/coordonnatrice de programmes d'enseignement",
+   "entreprise": "St. John Ambulance",
+   "lieu": "Emplacement Regina (SK)",
+   "date_publication": "29 décembre 2026",
+   "salaire": "Salaire non disponible",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51012391",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41405 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice de programmes d'enseignement Publiée le 29 décembre 2026 par Renseignements sur l’employeur St. John Ambulance Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Regina , SK Lieu de travail Sur place Salaire Conditions d’emploi Temps plein Commence dès que possible Source SaskJobs #1569452 Différentes régions Regina, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-18 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice de programmes d'enseignement CNP 41405 Région de Regina–Moose Mountain Salaire médian Aide - 43,27 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Offres d’emploi semblables ...rayon de Regina (SK) coordonnateur/coordonnatrice de programmes d'enseignement Alzheimer Society of Saskatchewan"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "51012324",
+   "titre": "coordonnateur/coordonnatrice d'activités sportives",
+   "entreprise": "Aventurex",
+   "lieu": "Emplacement Québec (QC)",
+   "date_publication": "29 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t20,00 $ à 25,00 $ de l'heure (à négocier)",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51012324",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41406 16 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice d'activités sportives Publiée le 29 décembre 2026 par Renseignements sur l’employeur Aventurex Ce lien ouvrira dans une nouvelle fenêtre Candidature directe Candidature directe Ouvrez une session pour postuler directement sur le Guichet-Emplois ou créez un compte Plus pour débuter. S’inscrire au compte Plus Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Vous avez soumis votre candidature pour ce poste sur le Guichet-Emplois ! Vous avez retiré votre candidature pour ce poste. Renseignements sur l’emploi Études: Baccalauréat. ou experience équivalente. Tâches: Superviser le personnel professionnel, les chefs de programme, les instructeurs et les bénévoles. Effectuer des tâches administratives. Fonctions et activités des superviseurs: 1 à 2 personne(s). 3 à 4 personnes. 5 à 10 personnes. Titres de compétence (certificats, permis, affiliations, cours, etc.): Certificat en secourisme. Information de transport et de voyage: Permis de conduire valide. Qualités personnelles: Excellente communication orale. Excellente communication écrite. Jugement. Sens de l'organisation. Esprit d'équipe. Questions de sélection: Avez-vous de l'expérience de travail dans ce domaine?. Expérience: 1 an à moins de 2 ans. Emplacement Québec , QC G1L 5A1 Lieu de travail Sur place Salaire 20,00 $ à 25,00 $ HOUR de l’heure (À négocier) / 30 à 35 heures par semaine Conditions d’emploi Permanent Temps plein Commence dès que possible postes vacants 1 poste vacant Source Guichet-Emplois #3751225 Différentes régions Québec, QC Aperçu Langues Français Éducation Baccalauréat ou expérience équivalente Expérience 1 an à moins de 2 ans Sur place Le travail doit être effectué en personne. Il n’y aucune possibilité de travail à distance. Responsabilités Tâches Superviser le personnel professionnel, les chefs de programme, les instructeurs et les bénévoles Effectuer des tâches administratives Fonctions et activités des superviseurs 1 à 2 personne(s) 3 à 4 personnes 5 à 10 personnes Titres de compétences Titres de compétence (certificats, permis, affiliations, cours, etc.) Certificat en secourisme Renseignements supplémentaires Information de transport et de voyage Permis de conduire valide Qualités p"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "51008927",
+   "titre": "consultant/consultante en immigration",
+   "entreprise": "McDonald & Associates Inc.",
+   "lieu": "Emplacement Mississauga (ON)",
+   "date_publication": "28 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t35 200,00 $ à 94 300,00 $ par année",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51008927",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41403 25 Chargement en cours, veuillez patienter... Annuler consultant/consultante en immigration Publiée le 28 décembre 2026 par Renseignements sur l’employeur McDonald & Associates Inc. Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Mississauga , ON Lieu de travail Hybride Salaire 35 200 $ à 94 300 $ YEAR par année Conditions d’emploi Durée fixe ou contrat Commence dès que possible postes vacants 1 poste vacant Source indeed.com #10364899435 Différentes régions Mississauga, ON Voir l’offre d’emploi complète sur indeed.com Ce lien ouvrira dans une nouvelle fenêtre Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail consultant/consultante en immigration CNP 41403 Région de Toronto Salaire médian Aide - 45,67 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Offres d’emploi semblables ...rayon de Mississauga (ON) consultant/consultante en immigration NNC Immigration Services Inc. "
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "50998224",
+   "titre": "programmateur/programmatrice en matière de loisirs",
+   "entreprise": "NL Health Services",
+   "lieu": "Emplacement St. John's (NL)",
+   "date_publication": "27 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t27,61 $ à 30,67 $ de l'heure",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50998224",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41406 18 Chargement en cours, veuillez patienter... Annuler programmateur/programmatrice en matière de loisirs Appellation affichée sur CareerBeacon - Recreation Therapy Worker II Publiée le 27 décembre 2026 par Renseignements sur l’employeur NL Health Services Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement St. John's , NL Lieu de travail Sur place Salaire 27,61 $ à 30,67 $ HOUR de l’heure Conditions d’emploi Durée fixe ou contrat Temps plein Commence dès que possible postes vacants 1 poste vacant Source CareerBeacon #2246759 Différentes régions St. John's, NL Voir l’offre d’emploi complète sur CareerBeacon Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-26 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail programmateur/programmatrice en matière de loisirs CNP 41406 Région d'Avalon Peninsula Salaire médian Aide - 32,90 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personne"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "51000970",
+   "titre": "coordonnateur/coordonnatrice de projets de construction",
+   "entreprise": "EllisDon",
+   "lieu": "Emplacement Ottawa (ON)",
+   "date_publication": "27 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t60 000,00 $ à 70 000,00 $ par année",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51000970",
+   "requete": "coordonnatrice de projets | Montréal",
+   "description": "70010 18 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice de projets de construction Appellation affichée sur CareerBeacon - Project Coordinator Publiée le 27 décembre 2026 par Renseignements sur l’employeur EllisDon Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Ottawa , ON Lieu de travail Sur place Salaire 60 000 $ à 70 000 $ YEAR par année Conditions d’emploi Permanent Temps plein Commence dès que possible Source CareerBeacon #4004137 Différentes régions Ottawa, ON Voir l’offre d’emploi complète sur CareerBeacon Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-27 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice de projets de construction CNP 70010 Région d'Ottawa Salaire médian Aide - 50,61 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Offres d’emploi semblables ...rayon de Ottawa (ON) directe"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "50993422",
+   "titre": "coordonnateur/coordonnatrice de projets de construction",
+   "entreprise": "EllisDon",
+   "lieu": "Emplacement Surrey (BC)",
+   "date_publication": "25 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t70 000,00 $ à 80 000,00 $ par année",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50993422",
+   "requete": "coordonnatrice de projets | Montréal",
+   "description": "70010 18 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice de projets de construction Appellation affichée sur CareerBeacon - Project Coordinator Publiée le 25 décembre 2026 par Renseignements sur l’employeur EllisDon Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Surrey , BC Lieu de travail Sur place Salaire 70 000 $ à 80 000 $ YEAR par année Conditions d’emploi Permanent Temps plein Commence dès que possible Source CareerBeacon #3512074 Différentes régions Surrey, BC Voir l’offre d’emploi complète sur CareerBeacon Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-25 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice de projets de construction CNP 70010 Région de Lower Mainland–Sud-ouest Salaire médian Aide - 55,29 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Offres d’emploi semblables ...rayon de "
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "51010140",
+   "titre": "agent administratif/agente administrative de projet",
+   "entreprise": "Kenan Courier and Logistics",
+   "lieu": "Emplacement North Bay (ON)",
+   "date_publication": "28 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t29,50 $ de l'heure",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51010140",
+   "requete": "agent de projets | Québec",
+   "description": "13100 16 Chargement en cours, veuillez patienter... Annuler agent administratif/agente administrative de projet Publiée le 28 décembre 2026 par Renseignements sur l’employeur Kenan Courier and Logistics Ce lien ouvrira dans une nouvelle fenêtre Candidature directe Candidature directe Ouvrez une session pour postuler directement sur le Guichet-Emplois ou créez un compte Plus pour débuter. S’inscrire au compte Plus Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Vous avez soumis votre candidature pour ce poste sur le Guichet-Emplois ! Vous avez retiré votre candidature pour ce poste. Renseignements sur l’emploi Études: Certificat ou diplôme. Milieu de travail: Secteur privé. Compagnie de transport. Tâches: Mettre en œuvre de nouvelles procédures administratives . Examiner et évaluer les nouvelles procédures administratives . Établir l'ordre de priorité des tâches, s'assurer que les procédures sont suivies et que les délais sont respectés. Effectuer des activités à caractère administratif des établissements. Aider à la préparation du budget d'exploitation, assurer le contrôle des stocks et le contrôle budgétaire. Rassembler les données et préparer des lettres, des manuels et des rapports périodiques et spéciaux. Superviser et coordonner les services administratifs et les procédures de bureau. Planifier et assurer le contrôle financier du budget et des dépenses. Proposer des améliorations aux méthodes, aux systèmes et aux procédures. Mener des études afin de déterminer le bon fonctionnement et l'efficacité des politiques et des programmes de gestion. Analyser et donner des conseils sur les méthodes de gestion et sur l'organisation d'une entreprise. Systèmes de gestion (sig ou bd): MS Project. Microsoft Visio. MS Excel. MS PowerPoint. MS Word. Google Drive. Questions de sélection: Avez-vous de l'expérience de travail dans ce domaine?. Expérience: 1 an à moins de 2 ans. Emplacement North Bay , ON P1B 2Y8 Lieu de travail Sur place Salaire 29,50 $ HOUR de l’heure / 35 heures par semaine Conditions d’emploi Permanent Temps plein Commence dès que possible postes vacants 1 poste vacant Source Guichet-Emplois #3752151 Différentes régions North Bay, ON Aperçu Langues Anglais Éducation Certificat ou diplôme Expérience 1 an à moins de 2 ans Sur place Le trav"
+  },
+  {
+   "source": "Guichet-Emplois",
+   "id": "50997869",
+   "titre": "agent administratif/agente administrative de projet",
+   "entreprise": "ForêtCompétences",
+   "lieu": "Emplacement Québec (QC)",
+   "date_publication": "27 décembre 2026",
+   "salaire": "Salaire :\n\t\t\t\t\t\t50 000,00 $ à 64 000,00 $ par année",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50997869",
+   "requete": "agent de projets | Québec",
+   "description": "13100 33 Chargement en cours, veuillez patienter... Annuler agent administratif/agente administrative de projet Appellation affichée sur JobsMedia.ca - Agent de soutien administratif et financier aux projets Publiée le 27 décembre 2026 par Renseignements sur l’employeur ForêtCompétences Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Lieu de travail : 965 avenue Newton, bureau 254, Québec (Québec), G1P 4M4Supérieur immédiat : Directeur généralPourquoi choisir ForêtCompétences?Pour avoir des tâches diversifiées et être autonome dans votre travail.Pour se joindre à une petite équipe de travail dynamique et engagée.Pour avoir une flexibilité d?horaire qui permet une réelle conciliation travail-vie personnelle.Sommaire du posteTravaillant en étroite collaboration avec les chargés de projets et le comptable, l?agent(e) de soutien administratifs et financiers aux projets joue un rôle central dans le succès de nos divers projets de formation. La personne occupant ce poste assure le suivi administratif rigoureux des ententes de financement, de la collecte des factures et des pièces justificatives auprès des fournisseurs et des entreprises participantes, jusqu?à la préparation des remboursements de dépenses des participants et de la reddition de comptes. Elle pourra également réaliser des projets spécifiques qui lui sont confiés. Principales responsabilités:Assurer le suivi administratif et financier des projets· Gérer les dossiers numériques des projets de formation, de leur ouverture à leur archivage.· Assurer le suivi des signatures, le classement des ententes de financement, des contrats et autres documents administratifs liés au projet.· Compiler les registres de présence dans les formats demandés par les bailleurs de fonds.· Produire et acheminer les attestations de formation des participants, au besoin.· Informer les entreprises des procédures de facturation et des documents à fournir pour les remboursements de dépenses prévues au projet.· Recueillir les pièces justificatives auprès des entreprises et les factures auprès des fournisseurs, et effectuer les relances nécessaires.· Répondre aux questions des entreprises concernant les documents à fournir, la facturation et les remboursements.· Vérifier la conformité des d"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4479393634",
+   "titre": "Assistant Project Manager - Water Sector",
+   "entreprise": "Stantec",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-27",
+   "lien": "https://www.linkedin.com/jobs/view/4479393634",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4403632571",
+   "titre": "Assistant Project Engineer",
+   "entreprise": "Stantec",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-27",
+   "lien": "https://www.linkedin.com/jobs/view/4403632571",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507585915",
+   "titre": "Project Co-ordinator",
+   "entreprise": "Realtime Recruitment",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4507585915",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498513630",
+   "titre": "CS Europe EUV UIR Deinstall Coordinator",
+   "entreprise": "ASML",
+   "lieu": "Leixlip, Comté de Kildare, Irlande",
+   "date_publication": "2026-12-25",
+   "lien": "https://www.linkedin.com/jobs/view/4498513630",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4497338597",
+   "titre": "Web Operations Specialist, Workflow Automation",
+   "entreprise": "Bentley Systems",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4497338597",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4490131347",
+   "titre": "Assistant Project Manager - Real Estate",
+   "entreprise": "Turner & Townsend",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4490131347",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498530211",
+   "titre": "Analyst, Sustainable Investment Implementation",
+   "entreprise": "Marsh",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4498530211",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498801923",
+   "titre": "Licensing Operations & Compliance Coordinator",
+   "entreprise": "Festival Republic",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4498801923",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4499058780",
+   "titre": "Executive Assistant - VP, License Compliance Lead",
+   "entreprise": "Autodesk",
+   "lieu": "Région métropolitaine de Dublin",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4499058780",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4501390776",
+   "titre": "Service Coordinator - Fire Maintenance Division",
+   "entreprise": "Elevation Recruitment",
+   "lieu": "Région métropolitaine de Dublin",
+   "date_publication": "2026-12-27",
+   "lien": "https://www.linkedin.com/jobs/view/4501390776",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" OR \"programme assistant\" | Dublin, County Dublin, Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498594159",
+   "titre": "Youth & Community Engagement Worker - Dublin South West",
+   "entreprise": "Jigsaw - The National Centre for Youth Mental Health",
+   "lieu": "ˈtælə, South Dublin, Irlande",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4498594159",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498414201",
+   "titre": "Learning & Development Partner",
+   "entreprise": "Tuath Housing Association",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4498414201",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4456752473",
+   "titre": "Community Manager – French Speaking (12-Month Contract)",
+   "entreprise": "Reddit, Inc.",
+   "lieu": "Irlande",
+   "date_publication": "2026-12-27",
+   "lien": "https://www.linkedin.com/jobs/view/4456752473",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506518757",
+   "titre": "DNE26232 Beag 0-5 Multidisciplinary Team Manager  Bainisteoir Foireann Ildisciplíneach",
+   "entreprise": "HSE Dublin and North East Recruitment",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4506518757",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4500272647",
+   "titre": "Training and Development Coordinator",
+   "entreprise": "Magna International",
+   "lieu": "Bagenalstown, Comté de Carlow, Irlande",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4500272647",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4445801191",
+   "titre": "Senior Scientific Engagement & Program Manager",
+   "entreprise": "Novartis Ireland",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4445801191",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505353869",
+   "titre": "Academic Mentor",
+   "entreprise": "European Institute of Policy Research and Human Rights-AISBL",
+   "lieu": "Irlande",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4505353869",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498579199",
+   "titre": "Director of Education and Training",
+   "entreprise": "Royal College of Physicians of Ireland",
+   "lieu": "Irlande",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4498579199",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4456737529",
+   "titre": "Community Manager – French Speaking (12-Month Contract)",
+   "entreprise": "Reddit, Inc.",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-27",
+   "lien": "https://www.linkedin.com/jobs/view/4456737529",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4500006378",
+   "titre": "Customer Support Enablement Partner",
+   "entreprise": "Fin",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4500006378",
+   "requete": "\"volunteer coordinator\" OR \"community engagement\" OR \"education programme\" OR \"youth programme\" | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4497576792",
+   "titre": "Senior Project Coordinator, Spain and Portugal",
+   "entreprise": "Revolution Medicines",
+   "lieu": "Espagne",
+   "date_publication": "2026-12-26",
+   "lien": "https://www.linkedin.com/jobs/view/4497576792",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506686638",
+   "titre": "Executive Assistant and Project Coordinator",
+   "entreprise": "Robert Walters",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4506686638",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506535510",
+   "titre": "Jefa/jefe de proyectos BMS para Portugal",
+   "entreprise": "EFICIA",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4506535510",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4470651281",
+   "titre": "Sr. Pre-Construction Manager with French, EMEA Pre-Construction",
+   "entreprise": "Amazon Web Services (AWS)",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4470651281",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4504772934",
+   "titre": "Finance Transformation Analyst",
+   "entreprise": "Hays",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4504772934",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498727210",
+   "titre": "Junior Project Officer - Healthcare",
+   "entreprise": "IDOM Consulting, Engineering, Architecture",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4498727210",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507386889",
+   "titre": "Club Manager French/Spanish Market",
+   "entreprise": "AIM Sport",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4507386889",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4503039301",
+   "titre": "Business Support Executive - Spain",
+   "entreprise": "GoGlobal",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4503039301",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4473972494",
+   "titre": "Assistant - Secretaria/o de socio con 5 años de experiencia",
+   "entreprise": "Cuatrecasas",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4473972494",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505884014",
+   "titre": "Consultor Senior PMO",
+   "entreprise": "Fujitsu",
+   "lieu": "Madrid, Communauté de Madrid, Espagne",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4505884014",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Madrid, Community of Madrid, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  }
+ ]
+}
