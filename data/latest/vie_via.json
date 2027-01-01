@@ -1,15 +1,33 @@
 {
- "genere_le": "2026-12-31T13:02:07.118574+00:00",
+ "genere_le": "2027-01-01T13:36:19.335379+00:00",
  "statut": {
   "requetes": 2,
   "erreurs": 0,
-  "offres": 24,
+  "offres": 25,
   "bloque": false,
   "notes": [
-   "duree 7 s"
+   "duree 6 s"
   ]
  },
  "offres": [
+  {
+   "source": "Business France",
+   "id": 249801,
+   "titre": "Contrôleur de gestion H/F (H/F)",
+   "entreprise": "SADE - COMPAGNIE GENERALE DE TRAVAUX HYDRAULIQUES",
+   "pays": "BELGIQUE",
+   "ville": "BRUXELLES",
+   "type": "VIE",
+   "duree_mois": 12,
+   "debut": "2027-03-01T00:00:00",
+   "indemnite": 2978.53,
+   "date_publication": "2027-01-01T00:00:00",
+   "date_expiration": "2027-01-31T00:00:00",
+   "presentation_entreprise": "Entreprise plus que centenaire, SADE est spécialiste des réseaux et des infrastructures en France et à l’international (10 pays). Elle est l'entreprise de référence (6000 collaborateurs) du cycle de l'eau dans le Groupe NGE. Elle promeut des solutions techniques sobres et innovantes pour des réseaux vertueux et des infrastructures décarbonées. Engagés dans une démarche RSE, nous favorisons la diversité, l’égalité des chances et le respect de l’environnement. Toutes les candidatures sont étudiées sans discrimination.",
+   "description": "Vous souhaitez développer votre expertise en finance au sein d’une filiale opérationnelle, dans un environnement international et au plus près des enjeux business ? ARGEA, filiale de SADE en Belgique, recherche un(e) V.I.E. Contrôleur de Gestion basé(e) à Bruxelles. Rattaché(e) directement au Responsable du Contrôle de gestion de l’entité belge, vous participerez au pilotage de la performance financière de la filiale et accompagnerez les équipes dans le suivi de leur activité. Vos missions Dans ce cadre, vous interviendrez notamment sur : la préparation et le suivi des budgets et forecasts ; le suivi mensuel des résultats et indicateurs financiers ; l’analyse des écarts entre réalisé, budget et prévisions ; le suivi de la performance économique des activités et projets ; la production des reportings financiers et tableaux de bord à destination de la Direction ; l’analyse des coûts, marges et principaux KPI de gestion ; la participation aux clôtures mensuelles et annuelles ; la fiabilisation et l'amélioration des outils et processus de contrôle de gestion ; la réalisation d’analyses ponctuelles permettant d’accompagner le DAF et les équipes opérationnelles dans leurs prises de décision.",
+   "profil_ideal": "Votre profil Formation supérieure Bac+5 en finance, contrôle de gestion, audit ou école de commerce ; Une première expérience en contrôle de gestion, audit ou finance d’entreprise, notamment à travers un stage ou une alternance, serait appréciée ; Très bonne maîtrise d’Excel et appétence pour les outils de reporting et d’analyse de données ; Bon niveau d’anglais professionnel ; la pratique du néerlandais est un plus ; Rigueur, esprit d’analyse et capacité à travailler avec des interlocuteurs opérationnels ; Autonomie, curiosité et envie d’évoluer dans un environnement international.",
+   "lien": "https://mon-vie-via.businessfrance.fr/offres/249801"
+  },
   {
    "source": "Business France",
    "id": 250157,
