@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-01T13:36:27.136340+00:00",
+ "genere_le": "2027-01-02T12:08:30.518172+00:00",
  "profil": "profil_b",
  "statut_par_source": {
   "hellowork": {
@@ -35,32 +35,44 @@
    ]
   },
   "guichetemplois": {
-   "requetes": 18,
+   "requetes": 17,
    "erreurs": 0,
-   "offres": 14,
+   "offres": 13,
    "bloque": false,
    "notes": [
-    "duree 27 s"
+    "duree 15 s"
    ]
   },
   "linkedin": {
-   "requetes": 7,
-   "erreurs": 7,
-   "offres": 0,
+   "requetes": 16,
+   "erreurs": 13,
+   "offres": 30,
    "bloque": true,
    "notes": [
     "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
     "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=coordinator+OR+officer+charity+OR+%22non",
-    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=coordinator+OR+officer+charity+OR+%22non",
     "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22volunteer+coordinator%22+OR+%22commun",
     "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22volunteer+coordinator%22+OR+%22commun",
     "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
-    "429 repetes : limite LinkedIn, arret"
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm",
+    "HTTP 429 https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%22project+coordinator%22+OR+%22programm"
    ]
   }
  },
  "offres": [
+  {
+   "source": "Guichet-Emplois",
+   "id": "51019041",
+   "titre": "coordonnateur/coordonnatrice des loisirs",
+   "entreprise": "Saskatchewan Health Authority",
+   "lieu": "Emplacement Leader (SK)",
+   "date_publication": "01 janvier 2027",
+   "salaire": "Salaire :\n\t\t\t\t\t\tÉchelle salariale 13, 2 799,00 $ à 3 000,00 $ (3 échelons)",
+   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51019041",
+   "requete": "coordonnateur de programmes | Montréal",
+   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 01 janvier 2027 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Leader , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Durée fixe ou contrat Temps partiel Commence dès que possible Source SaskJobs #1570275 Différentes régions Leader, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-08 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Swift Current–Moose Jaw Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-12-02"
+  },
   {
    "source": "Guichet-Emplois",
    "id": "51017536",
@@ -71,7 +83,7 @@
    "salaire": "Salaire :\n\t\t\t\t\t\tÉchelle salariale 13, 2 799,00 $ à 3 000,00 $ (3 échelons)",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51017536",
    "requete": "coordonnateur de programmes | Montréal",
-   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 31 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Prince Albert , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Temps partiel Commence dès que possible Source SaskJobs #1570063 Différentes régions Prince Albert, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-07 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Prince Albert Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-11-24"
+   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 31 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Prince Albert , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Temps partiel Commence dès que possible Source SaskJobs #1570063 Différentes régions Prince Albert, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-07 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Prince Albert Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-12-02"
   },
   {
    "source": "Guichet-Emplois",
@@ -95,7 +107,7 @@
    "salaire": "Salaire :\n\t\t\t\t\t\tÉchelle salariale 13, 2 799,00 $ à 3 000,00 $ (3 échelons)",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51012726",
    "requete": "coordonnateur de programmes | Montréal",
-   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 29 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Assiniboia , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Durée fixe ou contrat Temps plein Commence dès que possible Source SaskJobs #1569611 Différentes régions Assiniboia, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-05 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Swift Current–Moose Jaw Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-11-24"
+   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 29 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Assiniboia , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Durée fixe ou contrat Temps plein Commence dès que possible Source SaskJobs #1569611 Différentes régions Assiniboia, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-05 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Swift Current–Moose Jaw Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-12-02"
   },
   {
    "source": "Guichet-Emplois",
@@ -107,7 +119,7 @@
    "salaire": "Salaire :\n\t\t\t\t\t\tÉchelle salariale 13, 2 799,00 $ à 3 000,00 $ (3 échelons)",
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51012810",
    "requete": "coordonnateur de programmes | Montréal",
-   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 29 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Watson , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Temps plein Commence dès que possible Source SaskJobs #1569511 Différentes régions Watson, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-05 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Yorkton–Melville Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-11-24"
+   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 29 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Watson , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Temps plein Commence dès que possible Source SaskJobs #1569511 Différentes régions Watson, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-05 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Yorkton–Melville Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-12-02"
   },
   {
    "source": "Guichet-Emplois",
@@ -147,18 +159,6 @@
   },
   {
    "source": "Guichet-Emplois",
-   "id": "51017413",
-   "titre": "coordonnateur/coordonnatrice des loisirs",
-   "entreprise": "Saskatchewan Health Authority",
-   "lieu": "Emplacement Esterhazy (SK)",
-   "date_publication": "28 décembre 2026",
-   "salaire": "Salaire :\n\t\t\t\t\t\tÉchelle salariale 13, 2 799,00 $ à 3 000,00 $ (3 échelons)",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/51017413",
-   "requete": "coordonnateur de programmes | Montréal",
-   "description": "41406 6 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice des loisirs Publiée le 28 décembre 2026 par Renseignements sur l’employeur Saskatchewan Health Authority Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Esterhazy , SK Lieu de travail Sur place Salaire 27,99 $ à 30,00 $ HOUR de l’heure Conditions d’emploi Temps plein Commence dès que possible Source SaskJobs #1562326 Différentes régions Esterhazy, SK Voir l’offre d’emploi complète sur SaskJobs Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-27 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice des loisirs CNP 41406 Région de Yorkton–Melville Salaire médian Aide - n/d Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Détails de la page Signaler un problème sur cette page Date de modification : 2026-11-24"
-  },
-  {
-   "source": "Guichet-Emplois",
    "id": "50998224",
    "titre": "programmateur/programmatrice en matière de loisirs",
    "entreprise": "NL Health Services",
@@ -195,18 +195,6 @@
   },
   {
    "source": "Guichet-Emplois",
-   "id": "50993422",
-   "titre": "coordonnateur/coordonnatrice de projets de construction",
-   "entreprise": "EllisDon",
-   "lieu": "Emplacement Surrey (BC)",
-   "date_publication": "25 décembre 2026",
-   "salaire": "Salaire :\n\t\t\t\t\t\t70 000,00 $ à 80 000,00 $ par année",
-   "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50993422",
-   "requete": "coordonnatrice de projets | Montréal",
-   "description": "70010 18 Chargement en cours, veuillez patienter... Annuler coordonnateur/coordonnatrice de projets de construction Appellation affichée sur CareerBeacon - Project Coordinator Publiée le 25 décembre 2026 par Renseignements sur l’employeur EllisDon Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Emplacement Surrey , BC Lieu de travail Sur place Salaire 70 000 $ à 80 000 $ YEAR par année Conditions d’emploi Permanent Temps plein Commence dès que possible Source CareerBeacon #3512074 Différentes régions Surrey, BC Voir l’offre d’emploi complète sur CareerBeacon Ce lien ouvrira dans une nouvelle fenêtre Publiée jusqu’au 2027-01-25 Avis important : Cette offre d’emploi a été fournie par un site partenaire. Le Guichet-Emplois n’est pas responsable de ce contenu. Signaler un problème avec cette offre d’emploi * Quel est le problème? Cette offre d'emploi inclut des renseignements erronés Salaire erroné Appellation d'emploi erronée Le lien vers l'offre d'emploi est brisé. / L'offre d'emploi est expirée ou le poste a été pourvu. Fournissez plus de détails : Signaler un cas présumé d’usage abusif du Guichet-Emplois Merci de votre aide! Vous ne recevrez pas de réponse. Pour toute question, s’il vous plaît contactez-nous . Compte Plus Créez un compte Plus pour optimiser votre recherche d’emploi et accéder à tous les outils sur le Guichet-Emplois ! Inscrivez-vous! Infos sur le marché du travail coordonnateur/coordonnatrice de projets de construction CNP 70010 Région de Lower Mainland–Sud-ouest Salaire médian Aide - 55,29 $ de l’heure Explorer cette carrière Salaire médian - Aide Le salaire médian est le revenu d’un emploi donné où la moitié des travailleurs gagne plus et l’autre moitié gagne moins. Cette information figure sur les offres d’emploi pour permettre aux chercheurs d’emploi de comparer le salaire offert avec le montant gagné par les autres travailleurs occupant le même emploi. Le Guichet-Emplois a préféré indiquer le salaire médian, dont le calcul est moins influencé par les revenus très faibles ou très élevés, plutôt que le salaire moyen qui est calculé en additionnant tous les salaires d’un groupe de personnes, puis en divisant le total obtenu par le nombre de personnes. Fermer Offres d’emploi semblables ...rayon de "
-  },
-  {
-   "source": "Guichet-Emplois",
    "id": "51010140",
    "titre": "agent administratif/agente administrative de projet",
    "entreprise": "Kenan Courier and Logistics",
@@ -228,6 +216,336 @@
    "lien": "https://www.guichetemplois.gc.ca/rechercheemplois/offredemploi/50997869",
    "requete": "agent de projets | Québec",
    "description": "13100 33 Chargement en cours, veuillez patienter... Annuler agent administratif/agente administrative de projet Appellation affichée sur JobsMedia.ca - Agent de soutien administratif et financier aux projets Publiée le 27 décembre 2026 par Renseignements sur l’employeur ForêtCompétences Ajouter aux favoris Vos favoris Pour ajouter une offre d’emploi à vos favoris, vous devez avoir un compte sur le Guichet-Emplois. Connectez-vous ou inscrivez-vous maintenant ! Ouvrir une session S’inscrire au compte Plus Actions Envoyer par courriel Copier le lien Renseignements sur l’emploi Lieu de travail : 965 avenue Newton, bureau 254, Québec (Québec), G1P 4M4Supérieur immédiat : Directeur généralPourquoi choisir ForêtCompétences?Pour avoir des tâches diversifiées et être autonome dans votre travail.Pour se joindre à une petite équipe de travail dynamique et engagée.Pour avoir une flexibilité d?horaire qui permet une réelle conciliation travail-vie personnelle.Sommaire du posteTravaillant en étroite collaboration avec les chargés de projets et le comptable, l?agent(e) de soutien administratifs et financiers aux projets joue un rôle central dans le succès de nos divers projets de formation. La personne occupant ce poste assure le suivi administratif rigoureux des ententes de financement, de la collecte des factures et des pièces justificatives auprès des fournisseurs et des entreprises participantes, jusqu?à la préparation des remboursements de dépenses des participants et de la reddition de comptes. Elle pourra également réaliser des projets spécifiques qui lui sont confiés. Principales responsabilités:Assurer le suivi administratif et financier des projets· Gérer les dossiers numériques des projets de formation, de leur ouverture à leur archivage.· Assurer le suivi des signatures, le classement des ententes de financement, des contrats et autres documents administratifs liés au projet.· Compiler les registres de présence dans les formats demandés par les bailleurs de fonds.· Produire et acheminer les attestations de formation des participants, au besoin.· Informer les entreprises des procédures de facturation et des documents à fournir pour les remboursements de dépenses prévues au projet.· Recueillir les pièces justificatives auprès des entreprises et les factures auprès des fournisseurs, et effectuer les relances nécessaires.· Répondre aux questions des entreprises concernant les documents à fournir, la facturation et les remboursements.· Vérifier la conformité des d"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506580776",
+   "titre": "Quality and Patient Safety Coordinator",
+   "entreprise": "Children’s Health Ireland Jobs",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4506580776",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4472533738",
+   "titre": "Clinic Coordinator - Dundalk",
+   "entreprise": "Hidden Hearing Ireland",
+   "lieu": "Dundalk, Comté de Louth, Irlande",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4472533738",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507939804",
+   "titre": "Bainisteoir Margaíochta Raidió Rí-Rá   (& Láithreoir)",
+   "entreprise": "Conradh na Gaeilge",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2027-01-01",
+   "lien": "https://www.linkedin.com/jobs/view/4507939804",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4499005479",
+   "titre": "Facilities Coordinator",
+   "entreprise": "Tuath Housing Association",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4499005479",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4499503424",
+   "titre": "Senior Associate, Onboarding",
+   "entreprise": "Fanatics",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2027-01-02",
+   "lien": "https://www.linkedin.com/jobs/view/4499503424",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4500272647",
+   "titre": "Training and Development Coordinator",
+   "entreprise": "Magna International",
+   "lieu": "Bagenalstown, Comté de Carlow, Irlande",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4500272647",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498414201",
+   "titre": "Learning & Development Partner",
+   "entreprise": "Tuath Housing Association",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4498414201",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506219208",
+   "titre": "LM2026-5259 - Grade IV, (Grád IV) Assistant Staff Officer - Louth Meath",
+   "entreprise": "HSE Dublin and North East Recruitment",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4506219208",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505074719",
+   "titre": "Grade IV, Grád IV Assistant Staff Officer Louth Meath IHA LM20265259",
+   "entreprise": "Health Service Executive",
+   "lieu": "Comté de Meath, Irlande",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4505074719",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506868998",
+   "titre": "Partnerships Operations Associate",
+   "entreprise": "TRM Labs",
+   "lieu": "Dublin, Comté de Dublin, Irlande",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4506868998",
+   "requete": "coordinator OR officer charity OR \"non-profit\" OR NGO OR education OR youth OR schools | Ireland",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4487754931",
+   "titre": "Opleidingscoördinator / coach technische leerwerktrajecten",
+   "entreprise": "Goflex Young Professionals B.V.",
+   "lieu": "Amsterdam, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4487754931",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507306403",
+   "titre": "PMO Officer Cloudmigratie",
+   "entreprise": "Bij Oranje",
+   "lieu": "Haarlem, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4507306403",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4505885207",
+   "titre": "Projectmedewerker Team Projecten",
+   "entreprise": "B&P Professionals",
+   "lieu": "Diemen, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4505885207",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506273428",
+   "titre": "Projectcoördinator Renovatie & Verduurzaming - Kracht Recruitment",
+   "entreprise": "Jobster",
+   "lieu": "Uithoorn, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4506273428",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4475964684",
+   "titre": "Projectcoördinator W",
+   "entreprise": "Unica Building Projects",
+   "lieu": "Amsterdam, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2027-01-01",
+   "lien": "https://www.linkedin.com/jobs/view/4475964684",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506863591",
+   "titre": "Project Management Officer",
+   "entreprise": "Bij Oranje",
+   "lieu": "Utrecht, Utrecht, Pays-Bas",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4506863591",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507047237",
+   "titre": "Technisch Projectcoördinator / Werkvoorbereider Installatietechniek",
+   "entreprise": "Gasservice Noordholland",
+   "lieu": "Purmerend, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4507047237",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4440057187",
+   "titre": "Technical Support Coördinator",
+   "entreprise": "Damen",
+   "lieu": "Amsterdam, Hollande Septentrionale, Pays-Bas",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4440057187",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4492501102",
+   "titre": "Programmacoördinator P&C en Financiële processen (domeinen LLO en SLO)",
+   "entreprise": "Provincie Utrecht",
+   "lieu": "Utrecht, Utrecht, Pays-Bas",
+   "date_publication": "2027-01-01",
+   "lien": "https://www.linkedin.com/jobs/view/4492501102",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506768526",
+   "titre": "Werkvoorbereider Groen",
+   "entreprise": "Booston.io",
+   "lieu": "Hazerswoude-Dorp, Hollande Méridionale, Pays-Bas",
+   "date_publication": "2027-01-01",
+   "lien": "https://www.linkedin.com/jobs/view/4506768526",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"programme officer\" education OR NGO OR non-profit | Amsterdam, North Holland, Netherlands",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507031792",
+   "titre": "EXECUTIVE ASSISTANT DEPARTAMENTO LEGAL",
+   "entreprise": "FUTURE TRACK",
+   "lieu": "Barcelone et périphérie",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4507031792",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4488298123",
+   "titre": "Executive Assistant",
+   "entreprise": "CELSA GROUP",
+   "lieu": "Barcelone et périphérie",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4488298123",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506717800",
+   "titre": "Assistant(e) Administration des Ventes / ADV - Barcelone",
+   "entreprise": "Wifirst",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4506717800",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507395202",
+   "titre": "Sales Enablement Manager (H/F) - French Speaker",
+   "entreprise": "LegalPlace",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4507395202",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506237227",
+   "titre": "ADM PMO & BU Coordinator",
+   "entreprise": "Zurich Insurance",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-29",
+   "lien": "https://www.linkedin.com/jobs/view/4506237227",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4498314105",
+   "titre": "Apprentice HR Transformation & Project Management",
+   "entreprise": "dsm-firmenich",
+   "lieu": "Barcelone et périphérie",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4498314105",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4507364448",
+   "titre": "Personal Assistant & Events Support",
+   "entreprise": "Titan OS",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-30",
+   "lien": "https://www.linkedin.com/jobs/view/4507364448",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506727566",
+   "titre": "Asistente Administración de Ventas / ADV - (H/M) - Contrato indefinido - Barcelona",
+   "entreprise": "Wifirst",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-31",
+   "lien": "https://www.linkedin.com/jobs/view/4506727566",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506686927",
+   "titre": "Executive Assistant to CEO",
+   "entreprise": "Robert Walters",
+   "lieu": "Barcelone, Catalogne, Espagne",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4506686927",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
+  },
+  {
+   "source": "LinkedIn",
+   "id": "4506685915",
+   "titre": "Operations Executive",
+   "entreprise": "COREcruitment Ltd",
+   "lieu": "Barcelone et périphérie",
+   "date_publication": "2026-12-28",
+   "lien": "https://www.linkedin.com/jobs/view/4506685915",
+   "requete": "\"project coordinator\" OR \"programme coordinator\" OR \"project officer\" OR \"executive assistant\" French | Barcelona, Catalonia, Spain",
+   "detail": "non recupere (limite LinkedIn)"
   }
  ]
 }

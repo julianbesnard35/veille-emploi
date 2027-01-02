@@ -1,12 +1,12 @@
 {
- "genere_le": "2027-01-01T13:36:19.335379+00:00",
+ "genere_le": "2027-01-02T12:08:32.478344+00:00",
  "statut": {
   "requetes": 2,
   "erreurs": 0,
-  "offres": 25,
+  "offres": 24,
   "bloque": false,
   "notes": [
-   "duree 6 s"
+   "duree 7 s"
   ]
  },
  "offres": [
@@ -441,24 +441,6 @@
    "description": "In order to support the Data Processing & Services team, Airbus Defence and Space is looking for a VIE - AI Research Engineer – Satellite Payload Data Processing (d/f/m) You are a highly motivated graduate? Then apply now! We look forward to you supporting us as a Volunteer for International Experience. Location: Immenstaad / Friedrichshafen Start: 01.04.2027 Duration: 24 months As a Data Processing & AI Engineer (d/f/m), you will learn how the latest AI technologies—including Agentic AI, foundation models and AI-assisted software engineering—can transform the development of satellite payload data processing algorithms. You will work closely with experts in radar, optical imaging and atmospheric sounding to explore new ideas, to prototype, benchmark and integrate state-of-the-art approaches into our engineering environment while identifying opportunities to improve operational processing chains. You will contribute to our department's AI strategy through proof-of-concepts, technology evaluations and best practices for AI-supported engineering. Definition VIE The Volunteer for International Experience (VIE) program is an international program sponsored by the French Ministry of Economy, Finance and Employment, open to Airbus to offer young professionals the opportunity to have valuable paid work experience abroad in a technical or business function. We are looking for highly motivated graduates aged 18 to 28 years, who are citizens of the European Union (all E.U. nationals, plus Norway, Iceland and Liechtenstein). Candidates meeting these criteria and interested in a VIE, please register before your 28th birthday on the website www.civiweb.com. For graduates who would be interested in a career with Airbus, this could be the start of a rewarding future in a dynamic and forward-thinking sector. Your location At the Airbus site in Immenstaad on Lake Constance, you’ll work where the future of Connected Intelligence, Space, and Air Power takes shape. In an environment that offers vision, you will shape technological innovations across domains. Our location thrives on dialogue: on campus, you’ll connect with a unique network of experts in satellite technology, military",
    "profil_ideal": "Your tasks and responsibilities Investigate and evaluate the latest AI technologies for satellite payload data processing. Prototype and benchmark AI-assisted algorithm development approaches. Develop proof-of-concepts for operational processing chains. Collaborate with remote sensing experts to transfer research into engineering practice. Explore modern AI-supported software engineering workflows. Contribute to the department's AI roadmap and technology strategy. Desired skills and qualifications We welcome applicants from computer science, remote sensing, physics, mathematics, electrical engineering and related disciplines who are interested in applying AI to challenging engineering problems. Passion for modern AI technologies, including Agentic AI and AI-assisted software engineering. Python programming skills and experience with modern software engineering practices. Excellent communication skills and ability to work in interdisciplinary and international teams. Fluent in English. French/German is a plus. Understand scientific publications and translate research into practical engineering solutions. Knowledge of Earth Observation, image processing or signal processing is a plus.",
    "lien": "https://mon-vie-via.businessfrance.fr/offres/250201"
-  },
-  {
-   "source": "Business France",
-   "id": 249424,
-   "titre": "Consultant comptable financier (H/F)",
-   "entreprise": "EFE INTERNATIONAL",
-   "pays": "BRESIL",
-   "ville": "SAO PAULO",
-   "type": "VIE",
-   "duree_mois": 24,
-   "debut": "2027-04-01T00:00:00",
-   "indemnite": 2743.28,
-   "date_publication": "2026-12-27T00:00:00",
-   "date_expiration": "2027-01-11T00:00:00",
-   "presentation_entreprise": "EFE International permet et facilite l’accès au dispositif Volontariat International en Entreprise (V.I.E) pour les Entreprises de Français.es à l’Etranger (E.F.E). EFE International a été créée en 2021 afin de valoriser les entrepreneurs français dans le monde, avec un triple objectif : -Développer le commerce extérieur de la France , -Renforcer les liens déjà existant des E.F.E avec la France , -Donner de nouvelles opportunités à de jeunes professionnel.les. EFE International transmettra à l’E.F.E qui recrute, votre candidature : à vos CV et lettre de motivation !",
-   "description": "A propos de l'entreprise : BPC Partners est un SMALL BIG4, cabinet/fiduciaire spécialisé dans le conseil aux sociétés internationales implantées au Brésil. A propos du rôle et des missions : Le/la VIE deviendra progressivement un interlocuteur pour notre portefeuille de clients français et européens. Il apprendra la base de la fiscalité brésilienne, suivra les comptes mensuels des clients français, pourra intervenir sur des audits et DD, et pourra développer des compétences commerciales.",
-   "profil_ideal": "BPC Partners et ses clients exigent de la rigueur, des connaissances techniques en comptabilité, des aptitudes à apprendre vite (la fiscalité brésilienne notamment), la maîtrise du portugais (au moins niveau intermédiaire), la capacité à travailler en équipes, et de l´ambition. Expérience souhaitée : Expérience en comptabilité, audit, conseil ou fiscalité. Spécialisation : Comptabilité, fiscalité. Langues parlées : Français, Portugais et Anglais. Niveau d'étude : Bac +4 Diplôme : Diplôme (complet ou partiel) en Expertise Comptable en France",
-   "lien": "https://mon-vie-via.businessfrance.fr/offres/249424"
   }
  ]
 }
